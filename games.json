@@ -8,7 +8,7 @@
     "complexity": "Accessible",
     "price_range": "20-30 €",
     "playlists": ["solo-duo", "voyage", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "harmonies"],
+    "similar_to": ["cascadia", "harmonies", "love-letter"],
     "vibe": "Coopération tendue et silencieuse pour faire atterrir un avion ensemble.",
     "affiliate_url": "https://www.philibertnet.com/"
   },
@@ -21,7 +21,7 @@
     "complexity": "Familial",
     "price_range": "30-40 €",
     "playlists": ["soiree-chill", "solo-duo"],
-    "similar_to": ["harmonies", "azul"],
+    "similar_to": ["harmonies", "azul", "wingspan"],
     "vibe": "Créez un écosystème apaisant du Nord-Ouest américain à base de tuiles.",
     "affiliate_url": "https://www.philibertnet.com/"
   },
@@ -34,7 +34,7 @@
     "complexity": "Familial",
     "price_range": "30-35 €",
     "playlists": ["soiree-chill", "solo-duo", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "azul"],
+    "similar_to": ["cascadia", "azul", "wingspan"],
     "vibe": "Un puzzle poétique en 3D pour bâtir des paysages et accueillir des animaux.",
     "affiliate_url": "https://www.philibertnet.com/"
   },
@@ -47,7 +47,7 @@
     "complexity": "Facile",
     "price_range": "10-15 €",
     "playlists": ["voyage", "apero"],
-    "similar_to": ["sky-team"],
+    "similar_to": ["love-letter", "codenames"],
     "vibe": "Un jeu de mémoire et de déduction ultra rapide qui tient dans la poche.",
     "affiliate_url": "https://www.philibertnet.com/"
   },
@@ -60,7 +60,7 @@
     "complexity": "Familial",
     "price_range": "35-45 €",
     "playlists": ["soiree-chill", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "harmonies"],
+    "similar_to": ["cascadia", "harmonies", "splendor"],
     "vibe": "Posez de magnifiques carreaux de faïence en bloquant subtilement vos adversaires.",
     "affiliate_url": "https://www.philibertnet.com/"
   },
@@ -73,8 +73,60 @@
     "complexity": "Accessible",
     "price_range": "15-25 €",
     "playlists": ["apero"],
-    "similar_to": ["trio"],
+    "similar_to": ["trio", "love-letter"],
     "vibe": "Faites deviner plusieurs mots en un seul indice dans un duel d'espions.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "7-wonders-duel",
+    "title": "7 Wonders Duel",
+    "emoji": "🏛️",
+    "players": "2",
+    "duration": "30 min",
+    "complexity": "Initié",
+    "price_range": "25-30 €",
+    "playlists": ["solo-duo", "si-tu-as-aime"],
+    "similar_to": ["sky-team", "splendor"],
+    "vibe": "Un affrontement stratégique tendu à deux pour bâtir la plus grande civilisation.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "wingspan",
+    "title": "Wingspan",
+    "emoji": "🦉",
+    "players": "1-5",
+    "duration": "45-70 min",
+    "complexity": "Initié",
+    "price_range": "50-60 €",
+    "playlists": ["soiree-chill", "solo-duo"],
+    "similar_to": ["cascadia", "harmonies"],
+    "vibe": "Attirez les plus beaux oiseaux dans vos réserves naturelles grâce à un moteur de cartes fluide.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "splendor",
+    "title": "Splendor",
+    "emoji": "💎",
+    "players": "2-4",
+    "duration": "30 min",
+    "complexity": "Familial",
+    "price_range": "30-35 €",
+    "playlists": ["soiree-chill", "si-tu-as-aime"],
+    "similar_to": ["azul", "7-wonders-duel"],
+    "vibe": "Collectionnez des pierres précieuses et bâtissez votre empire marchand en quelques tours.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "love-letter",
+    "title": "Love Letter",
+    "emoji": "💌",
+    "players": "2-6",
+    "duration": "20 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": ["voyage", "apero"],
+    "similar_to": ["trio", "codenames"],
+    "vibe": "Un jeu de bluff et de déduction minimaliste de quelques cartes, idéal partout.",
     "affiliate_url": "https://www.philibertnet.com/"
   }
 ]

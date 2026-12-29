@@ -33,79 +33,124 @@
   <div class="menu-overlay" id="menuOverlay"></div>
 
   <main class="container">
-    <section class="hero">
-      <span class="badge-hero">Strasbourg & Alentours • Soirées & Locations</span>
-      <h1>Entrez dans la Guilde<br />des Soirées Jeux.</h1>
-      <p>Choisissez une playlist d’ambiance, empruntez nos boîtes contre caution ou invitez un maître du jeu chez vous pour expliquer les règles et animer votre soirée.</p>
-      <div class="hero-actions">
-        <a href="services.html" class="btn-primary">📜 Réserver une soirée / Louer</a>
-        <a href="catalogue.html" class="btn-secondary">Explorer le catalogue</a>
+    <section class="hero-book">
+      <div>
+        <span class="badge-hero">Strasbourg & Alentours • Soirées & Locations</span>
+        <h1>Entrez dans la Guilde<br />des Soirées Jeux.</h1>
+        <p>Choisissez une playlist d’ambiance, empruntez nos boîtes contre caution ou invitez un maître du jeu chez vous pour expliquer les règles et animer votre soirée.</p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn-primary">📜 Réserver une soirée / Louer</a>
+          <a href="catalogue.html" class="btn-secondary">Explorer le catalogue</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-note">
+          <strong>☕ Ambiances clé en main</strong>
+          Des sélections pensées comme des playlists pour trouver le bon jeu en 1 minute.
+        </div>
+        <div class="hero-note">
+          <strong>🛡️ Prêt simple contre caution</strong>
+          Emportez 3 jeux le week-end avec un mémo des règles en 1 page.
+        </div>
+        <div class="hero-note">
+          <strong>🎲 Zéro lecture de règles</strong>
+          Un animateur se déplace pour lancer et guider vos parties entre amis.
+        </div>
       </div>
     </section>
 
+    <!-- Playlists d'Ambiances (Slide horizontal sur mobile) -->
     <section class="section" id="playlists">
       <div class="section-header">
         <h2>Playlists d'Ambiances</h2>
+        <span class="swipe-hint">Glisser ↔</span>
         <span class="section-sub">Cliquez sur une catégorie pour filtrer le grimoire</span>
       </div>
       <div class="playlist-grid">
         <article class="playlist-card" data-filter="soiree-chill">
-          <div class="playlist-cover">☕</div>
+          <div class="card-icon">☕</div>
           <h3>Soirée Chill</h3>
           <p>Stratégie douce au coin du feu</p>
         </article>
         <article class="playlist-card" data-filter="solo-duo">
-          <div class="playlist-cover">⚔️</div>
+          <div class="card-icon">⚔️</div>
           <h3>Duel Solo & Duo</h3>
           <p>Affrontements et coop à 1 ou 2</p>
         </article>
         <article class="playlist-card" data-filter="voyage">
-          <div class="playlist-cover">🎒</div>
+          <div class="card-icon">🎒</div>
           <h3>Spécial Voyage</h3>
           <p>Petites boîtes d'aventuriers</p>
         </article>
         <article class="playlist-card" data-filter="si-tu-as-aime">
-          <div class="playlist-cover">✨</div>
+          <div class="card-icon">✨</div>
           <h3>Si tu as aimé...</h3>
           <p>Alternatives aux grands classiques</p>
         </article>
         <article class="playlist-card" data-filter="apero">
-          <div class="playlist-cover">🍻</div>
+          <div class="card-icon">🍻</div>
           <h3>Apéro & Taverne</h3>
           <p>Fous rires rapides garantis</p>
         </article>
       </div>
     </section>
 
-    <!-- Aperçu rapide des offres -->
+    <!-- Animations & Prêts de Jeux (Encarts uniformes + Slide horizontal sur mobile) -->
     <section class="section">
       <div class="section-header">
         <h2>Animations & Prêts de Jeux</h2>
-        <a href="services.html" class="section-sub" style="color: var(--gold);">Voir tous les détails →</a>
+        <span class="swipe-hint">Glisser ↔</span>
+        <a href="services.html" class="section-sub" style="color: var(--forest); font-weight: 600;">Voir tous les détails →</a>
       </div>
       <div class="services-grid">
-        <div class="service-card">
-          <h3>Prêt contre Caution</h3>
-          <p class="service-price">Dès 15 € / week-end</p>
-          <p style="color: var(--text-muted); font-size: 0.92rem;">Emportez une playlist de 3 jeux chez vous avec un résumé des règles en 1 page. Caution non encaissée rendue au retour.</p>
-          <a href="services.html#location" class="btn-secondary">En savoir plus</a>
-        </div>
-        <div class="service-card featured">
-          <span class="service-badge">Populaire</span>
-          <h3>Maître du Jeu à Domicile</h3>
-          <p class="service-price">Dès 60 € / soirée</p>
-          <p style="color: var(--text-muted); font-size: 0.92rem;">Je me déplace avec une sélection sur mesure, j’installe la table, j’explique les règles en 5 minutes et j’anime vos parties.</p>
-          <a href="services.html#animation" class="btn-primary">Réserver une animation</a>
-        </div>
+        <article class="offer-card">
+          <div class="offer-top">
+            <div class="card-icon">🛡️</div>
+            <div>
+              <h3>Prêt contre Caution</h3>
+              <span class="offer-price">Dès 15 € / week-end</span>
+            </div>
+          </div>
+          <p>3 jeux au choix dans le catalogue, fiche mémo des règles incluse, caution non encaissée.</p>
+          <a href="services.html#location" class="btn-secondary">Louer un pack</a>
+        </article>
+
+        <article class="offer-card featured">
+          <span class="offer-badge">Populaire</span>
+          <div class="offer-top">
+            <div class="card-icon">👑</div>
+            <div>
+              <h3>Animation à Domicile</h3>
+              <span class="offer-price">Dès 60 € / soirée</span>
+            </div>
+          </div>
+          <p>Maître du jeu chez vous, installation, explication des règles et animation (2h30).</p>
+          <a href="services.html#animation" class="btn-primary">Réserver une soirée</a>
+        </article>
+
+        <article class="offer-card">
+          <div class="offer-top">
+            <div class="card-icon">🏰</div>
+            <div>
+              <h3>Événements & Entreprises</h3>
+              <span class="offer-price">Sur devis</span>
+            </div>
+          </div>
+          <p>Team building, anniversaires, EVJF/EVG et soirées sur mesure pour 10 joueurs et plus.</p>
+          <a href="services.html#location" class="btn-secondary">Demander un devis</a>
+        </article>
       </div>
     </section>
 
+    <!-- Sélection du moment (Slide horizontal sur mobile grâce à mobile-slider) -->
     <section class="section">
       <div class="section-header">
         <h2 id="catalogueTitle">Sélection du moment</h2>
+        <span class="swipe-hint">Glisser ↔</span>
         <span class="section-sub" id="gamesCount">0 jeu</span>
       </div>
-      <div class="games-grid" id="gamesGrid"></div>
+      <div class="games-grid mobile-slider" id="gamesGrid"></div>
     </section>
   </main>
 
@@ -113,36 +158,4 @@
   <div class="product-modal" id="productModal" aria-hidden="true">
     <div class="product-backdrop" id="productBackdrop"></div>
     <div class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Fermer la fiche">✕</button>
-      <div class="product-hero">
-        <div class="product-cover" id="modalCover">🎲</div>
-        <div class="product-info">
-          <span class="product-tag" id="modalCategory">Playlist</span>
-          <h2 id="modalTitle">Titre du jeu</h2>
-          <p class="product-vibe" id="modalVibe">Description...</p>
-          <div class="product-meta">
-            <span id="modalPlayers">👥 2 joueurs</span>
-            <span id="modalDuration">⏱ 15 min</span>
-            <span id="modalComplexity">⚡ Accessible</span>
-            <span id="modalPrice">💶 20-30 €</span>
-          </div>
-          <div class="product-actions">
-            <a href="services.html" class="btn-primary">📜 Emprunter ce jeu</a>
-            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalBuyBtn">Voir sur Philibert</a>
-          </div>
-        </div>
-      </div>
-      <div class="product-similar">
-        <h3>Dans la même vibe</h3>
-        <div class="similar-grid" id="similarGrid"></div>
-      </div>
-    </div>
-  </div>
-
-  <footer class="footer">
-    <p>© 2026 LudoPlay — Animations & Prêts de jeux de société à Strasbourg et alentours.</p>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
-</html>
+      <button class="modal-close" id="modalClose" aria-label="Fermer la fiche

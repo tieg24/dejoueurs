@@ -1,3 +1,6 @@
+Voici le `index.html` complet. Sur GitHub, ouvrez le fichier, cliquez sur le crayon, sélectionnez tout (Ctrl+A ou Cmd+A), collez ce code, puis cliquez sur « Commit changes ».
+
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -60,7 +63,7 @@
       </div>
     </section>
 
-    <!-- Playlists d'Ambiances (Slide horizontal sur mobile) -->
+    <!-- Playlists d'Ambiances -->
     <section class="section" id="playlists">
       <div class="section-header">
         <h2>Playlists d'Ambiances</h2>
@@ -96,7 +99,7 @@
       </div>
     </section>
 
-    <!-- Animations & Prêts de Jeux (Encarts uniformes + Slide horizontal sur mobile) -->
+    <!-- Animations & Prêts de Jeux -->
     <section class="section">
       <div class="section-header">
         <h2>Animations & Prêts de Jeux</h2>
@@ -143,7 +146,7 @@
       </div>
     </section>
 
-    <!-- Sélection du moment (Slide horizontal sur mobile grâce à mobile-slider) -->
+    <!-- Sélection du moment -->
     <section class="section">
       <div class="section-header">
         <h2 id="catalogueTitle">Sélection du moment</h2>
@@ -158,4 +161,36 @@
   <div class="product-modal" id="productModal" aria-hidden="true">
     <div class="product-backdrop" id="productBackdrop"></div>
     <div class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Fermer la fiche
+      <button class="modal-close" id="modalClose" aria-label="Fermer la fiche">✕</button>
+      <div class="product-hero">
+        <div class="product-cover" id="modalCover">🎲</div>
+        <div class="product-info">
+          <span class="product-tag" id="modalCategory">Playlist</span>
+          <h2 id="modalTitle">Titre du jeu</h2>
+          <p class="product-vibe" id="modalVibe">Description...</p>
+          <div class="product-meta">
+            <span id="modalPlayers">👥 2 joueurs</span>
+            <span id="modalDuration">⏱ 15 min</span>
+            <span id="modalComplexity">⚡ Accessible</span>
+            <span id="modalPrice">💶 20-30 €</span>
+          </div>
+          <div class="product-actions">
+            <a href="services.html" class="btn-primary">📜 Emprunter ce jeu</a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalBuyBtn">Voir sur Philibert</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-similar">
+        <h3>Dans la même vibe</h3>
+        <div class="similar-grid" id="similarGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 LudoPlay — Animations & Prêts de jeux de société.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

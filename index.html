@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LudoPlay — La bande-son de vos soirées jeux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="#accueil" class="logo" id="logoLink">
+        <span class="logo-dot"></span> LudoPlay
+      </a>
+    </div>
+
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" placeholder="Chercher un jeu ou une ambiance..." autocomplete="off" />
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#playlists" class="nav-link active">Playlists</a>
+      <a href="#catalogue" class="nav-link">Catalogue</a>
+      <a href="#a-propos" class="nav-link">À propos</a>
+      <button class="btn-random" id="randomBtn">🔀 Mix aléatoire</button>
+    </nav>
+  </header>
+
+  <!-- Overlay Mobile pour le menu burger -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <!-- Contenu principal -->
+  <main class="container" id="accueil">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge-hero">100% Gratuit • Sélection éditoriale</span>
+        <h1>LA BANDE-SON DE<br />VOS SOIRÉES JEUX.</h1>
+        <p>Ne cherchez plus une boîte, choisissez une ambiance. Découvrez nos playlists de jeux classés par humeur.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" id="heroRandomBtn">🔀 Lancer un mix aléatoire</button>
+          <a href="#playlists" class="btn-secondary">Explorer les playlists</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filtres rapides (Pillules) -->
+    <section class="quick-filters" id="quickFilters">
+      <button class="pill active" data-filter="all">Tout voir</button>
+      <button class="pill" data-filter="soiree-chill">Soirée Chill</button>
+      <button class="pill" data-filter="solo-duo">Solo & Duo</button>
+      <button class="pill" data-filter="voyage">Spécial Voyage</button>
+      <button class="pill" data-filter="apero">Apéro & Ambiance</button>
+      <button class="pill" data-filter="si-tu-as-aime">Si tu as aimé...</button>
+    </section>
+
+    <!-- Grille des Playlists -->
+    <section class="section" id="playlists">
+      <div class="section-header">
+        <h2>Vos Playlists d'Ambiances</h2>
+        <span class="section-sub">Cliquez sur une pochette pour filtrer</span>
+      </div>
+      <div class="playlist-grid">
+        <article class="playlist-card neon-amber" data-filter="soiree-chill">
+          <div class="playlist-cover">☕</div>
+          <h3>Soirée Chill</h3>
+          <p>Jeux calmes, tactiques et relaxants</p>
+        </article>
+        <article class="playlist-card neon-green" data-filter="solo-duo">
+          <div class="playlist-cover">👥</div>
+          <h3>Duel Solo & Duo</h3>
+          <p>Parfaits à 1 ou 2 joueurs</p>
+        </article>
+        <article class="playlist-card neon-blue" data-filter="voyage">
+          <div class="playlist-cover">🎒</div>
+          <h3>Spécial Voyage</h3>
+          <p>Petites boîtes pour train & café</p>
+        </article>
+        <article class="playlist-card neon-purple" data-filter="si-tu-as-aime">
+          <div class="playlist-cover">✨</div>
+          <h3>Si tu as aimé...</h3>
+          <p>Les meilleures alternatives aux classiques</p>
+        </article>
+        <article class="playlist-card neon-pink" data-filter="apero">
+          <div class="playlist-cover">🎉</div>
+          <h3>Apéro & Ambiance</h3>
+          <p>Fous rires rapides garantis</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Catalogue des jeux -->
+    <section class="section" id="catalogue">
+      <div class="section-header">
+        <h2 id="catalogueTitle">Catalogue complet</h2>
+        <span class="section-sub" id="gamesCount">0 jeu</span>
+      </div>
+      <div class="games-grid" id="gamesGrid">
+        <!-- Généré dynamiquement par app.js -->
+      </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section class="section about-box" id="a-propos">
+      <h2>À propos de LudoPlay</h2>
+      <p>LudoPlay sélectionne les meilleurs jeux de société modernes et les organise comme des playlists musicales. Certains liens « Voir sur Philibert » sont des liens affiliés qui soutiennent le projet sans aucun surcoût pour vous.</p>
+    </section>
+  </main>
+
+  <!-- Page Produit (Modale plein écran style Spotify) -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-backdrop" id="productBackdrop"></div>
+    <div class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fermer la fiche">✕</button>
+      <div class="product-hero" id="modalHero">
+        <div class="product-cover" id="modalCover">🎲</div>
+        <div class="product-info">
+          <span class="product-tag" id="modalCategory">Playlist</span>
+          <h2 id="modalTitle">Titre du jeu</h2>
+          <p class="product-vibe" id="modalVibe">Description de l'ambiance...</p>
+          <div class="product-meta">
+            <span id="modalPlayers">👥 2 joueurs</span>
+            <span id="modalDuration">⏱ 15 min</span>
+            <span id="modalComplexity">⚡ Accessible</span>
+            <span id="modalPrice">💶 20-30 €</span>
+          </div>
+          <div class="product-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalBuyBtn">Acheter sur Philibert</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-similar">
+        <h3>Dans la même vibe</h3>
+        <div class="similar-grid" id="similarGrid">
+          <!-- Injecté par app.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 LudoPlay — Hébergé gratuitement sur GitHub Pages.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

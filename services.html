@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animations & Prêts — LudoPlay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="index.html" class="logo">🎲 LudoPlay</a>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#playlists" class="nav-link">Playlists</a>
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="services.html" class="nav-link active">Animations & Prêts</a>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge-hero">Offres Locales • Strasbourg & Eurométropole</span>
+      <h1>Zéro lecture de règles.<br />100% Plaisir autour de la table.</h1>
+      <p>Empruntez nos boîtes pour le week-end contre caution ou faites venir un animateur directement chez vous pour guider vos soirées entre amis, anniversaires ou événements.</p>
+    </section>
+
+    <section class="section" id="location">
+      <div class="section-header">
+        <h2>Nos Formules</h2>
+        <span class="section-sub">Adaptables selon la taille de votre groupe</span>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Playlist à Emporter</h3>
+          <p class="service-price">20 € / week-end</p>
+          <ul class="service-list">
+            <li>3 jeux au choix dans le catalogue</li>
+            <li>Fiche mémo des règles incluse</li>
+            <li>Retrait & retour sur Strasbourg</li>
+            <li>Caution non encaissée (chèque ou empreinte)</li>
+          </ul>
+          <a href="mailto:contact@ludoplay.fr?subject=Demande%20de%20location%20de%20jeux" class="btn-secondary">Demander une location</a>
+        </div>
+
+        <div class="service-card featured" id="animation">
+          <span class="service-badge">Formule Phare</span>
+          <h3>Animation à Domicile</h3>
+          <p class="service-price">80 € / soirée</p>
+          <ul class="service-list">
+            <li>Déplacement inclus (Strasbourg & alentours)</li>
+            <li>Sélection sur mesure selon vos goûts</li>
+            <li>Explication rapide des règles & animation (2h30)</li>
+            <li>Idéal pour 4 à 8 joueurs (amis, anniversaires)</li>
+          </ul>
+          <a href="mailto:contact@ludoplay.fr?subject=R%C3%A9servation%20Animation%20%C3%A0%20Domicile" class="btn-primary">Réserver cette soirée</a>
+        </div>
+
+        <div class="service-card">
+          <h3>Événements & Entreprises</h3>
+          <p class="service-price">Sur devis</p>
+          <ul class="service-list">
+            <li>Afterworks, team buildings, EVJF/EVG</li>
+            <li>10 joueurs et plus avec plusieurs tables</li>
+            <li>Jeux d’ambiance rapides & brise-glace</li>
+            <li>Animation fluide tout au long de l’événement</li>
+          </ul>
+          <a href="mailto:contact@ludoplay.fr?subject=Devis%20%C3%89v%C3%A9nement%20-%20Entreprise" class="btn-secondary">Demander un devis</a>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <h3>🛡️ Comment fonctionne le prêt contre caution ?</h3>
+        <p style="color: var(--text-muted); font-size: 0.94rem;">
+          Pour chaque emprunt, un <strong>chèque de caution</strong> (correspondant à la valeur neuve des jeux, en général entre 40 € et 100 €) est demandé à la remise des boîtes. Il n’est <strong>jamais encaissé</strong> et vous est restitué intégralement au retour après un rapide contrôle du matériel.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 LudoPlay — Pensez à remplacer contact@ludoplay.fr par votre vraie adresse email.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

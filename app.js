@@ -114,7 +114,8 @@ function openRandomGame() {
   toggleMenu(false);
 }
 document.getElementById('randomBtn').addEventListener('click', openRandomGame);
-document.getElementById('heroRandomBtn').addEventListener('click', openRandomGame);
+const heroRandomBtn = document.getElementById('heroRandomBtn');
+if (heroRandomBtn) heroRandomBtn.addEventListener('click', openRandomGame);;
 
 // Page Produit (Modale)
 function openProduct(id) {

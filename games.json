@@ -1,0 +1,80 @@
+[
+  {
+    "id": "sky-team",
+    "title": "Sky Team",
+    "emoji": "✈️",
+    "players": "2",
+    "duration": "15 min",
+    "complexity": "Accessible",
+    "price_range": "20-30 €",
+    "playlists": ["solo-duo", "voyage", "si-tu-as-aime"],
+    "similar_to": ["cascadia", "harmonies"],
+    "vibe": "Coopération tendue et silencieuse pour faire atterrir un avion ensemble.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "cascadia",
+    "title": "Cascadia",
+    "emoji": "🌲",
+    "players": "1-4",
+    "duration": "30-45 min",
+    "complexity": "Familial",
+    "price_range": "30-40 €",
+    "playlists": ["soiree-chill", "solo-duo"],
+    "similar_to": ["harmonies", "azul"],
+    "vibe": "Créez un écosystème apaisant du Nord-Ouest américain à base de tuiles.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "harmonies",
+    "title": "Harmonies",
+    "emoji": "🦊",
+    "players": "1-4",
+    "duration": "30 min",
+    "complexity": "Familial",
+    "price_range": "30-35 €",
+    "playlists": ["soiree-chill", "solo-duo", "si-tu-as-aime"],
+    "similar_to": ["cascadia", "azul"],
+    "vibe": "Un puzzle poétique en 3D pour bâtir des paysages et accueillir des animaux.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "trio",
+    "title": "Trio",
+    "emoji": "🃏",
+    "players": "3-6",
+    "duration": "15 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": ["voyage", "apero"],
+    "similar_to": ["sky-team"],
+    "vibe": "Un jeu de mémoire et de déduction ultra rapide qui tient dans la poche.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "azul",
+    "title": "Azul",
+    "emoji": "🔷",
+    "players": "2-4",
+    "duration": "30-45 min",
+    "complexity": "Familial",
+    "price_range": "35-45 €",
+    "playlists": ["soiree-chill", "si-tu-as-aime"],
+    "similar_to": ["cascadia", "harmonies"],
+    "vibe": "Posez de magnifiques carreaux de faïence en bloquant subtilement vos adversaires.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "codenames",
+    "title": "Codenames",
+    "emoji": "🕵️",
+    "players": "4-8+",
+    "duration": "15 min",
+    "complexity": "Accessible",
+    "price_range": "15-25 €",
+    "playlists": ["apero"],
+    "similar_to": ["trio"],
+    "vibe": "Faites deviner plusieurs mots en un seul indice dans un duel d'espions.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  }
+]

@@ -2,6 +2,7 @@
   {
     "id": "sky-team",
     "title": "Sky Team",
+    "image":"images/games/sky-team.jpg",
     "emoji": "✈️",
     "players": "2",
     "duration": "15 min",

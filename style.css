@@ -22,11 +22,15 @@
 body {
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg);
-  /* Discrètes gravures médiévales en filigrane (rose des vents & losanges) */
+  /* Rose des vents à gauche + Château médiéval à droite en filigrane */
   background-image:
-    radial-gradient(circle at 12% 18%, rgba(168, 131, 70, 0.07), transparent 32%),
-    radial-gradient(circle at 88% 82%, rgba(31, 64, 46, 0.06), transparent 32%),
-    url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23a88346' stroke-opacity='0.08' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='28'/%3E%3Cpath d='M60 18v84M18 60h84M36 36l48 48M84 36L36 84'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='260' viewBox='0 0 340 260'%3E%3Cg fill='none' stroke='%239b7b46' stroke-opacity='0.22' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M20 230h300'/%3E%3Cpath d='M55 230v-90h45v90M50 140v-18h12v10h11v-10h11v10h11v-10h10v18'/%3E%3Cpath d='M100 230v-125h140v125'/%3E%3Cpath d='M145 230v-45a25 25 0 0 1 50 0v45'/%3E%3Cpath d='M100 105v-18h16v10h16v-10h16v10h16v-10h16v10h16v-10h16v10h16v-10h12v18'/%3E%3Cpath d='M130 105v-45l40-35 40 35v45'/%3E%3Cpath d='M170 25V5m0 0l16 7-16 7'/%3E%3Cpath d='M240 230v-90h45v90M235 140v-18h12v10h11v-10h11v10h11v-10h10v18'/%3E%3Cpath d='M77 165v16M262 165v16M140 135v18M200 135v18'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cg fill='none' stroke='%239b7b46' stroke-opacity='0.20' stroke-width='1.8'%3E%3Ccircle cx='150' cy='150' r='115'/%3E%3Ccircle cx='150' cy='150' r='102' stroke-dasharray='6 6'/%3E%3Ccircle cx='150' cy='150' r='22'/%3E%3Cpath d='M150 18l16 106 106 26-106 26-16 106-16-106-106-26 106-26z'/%3E%3Cpath d='M150 18v264M18 150h264M72 72l156 156M228 72L72 228'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 10% 15%, rgba(168, 131, 70, 0.08), transparent 35%),
+    radial-gradient(circle at 90% 80%, rgba(31, 64, 46, 0.07), transparent 35%);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat;
+  background-position: right -15px top 85px, left -45px top 200px, center, center;
+  background-size: 320px auto, 290px auto, cover, cover;
   color: var(--text);
   line-height: 1.55;
   min-height: 100vh;
@@ -194,13 +198,13 @@ a {
 
 /* Hero — Esprit Grimoire / Livre ouvert */
 .hero-book {
-  background: linear-gradient(90deg, #f3ecdd 0%, #fbf7ee 48%, #e4d7bf 50%, #fbf7ee 52%, #f3ecdd 100%);
+  background: var(--bg-card);
   border: 2px solid #8f744c;
-  outline: 6px solid rgba(143, 116, 76, 0.16);
+  outline: 6px solid rgba(143, 116, 76, 0.14);
   border-radius: 16px;
   padding: 3rem 2.5rem;
   margin-bottom: 2.8rem;
-  box-shadow: 0 18px 40px rgba(42, 36, 29, 0.1);
+  box-shadow: 0 14px 32px rgba(42, 36, 29, 0.08);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 2.5rem;

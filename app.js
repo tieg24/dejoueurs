@@ -18,35 +18,36 @@ const playlistLabels = {
   'soiree-chill': 'Soirée Chill',
   'solo-duo': 'Duel Solo & Duo',
   voyage: 'Spécial Voyage',
-  apero: 'Apéro & Ambiance',
+  apero: 'Apéro & Taverne',
   'si-tu-as-aime': 'Si tu as aimé...'
 };
 
 // Menu burger mobile
 function toggleMenu(open) {
-  navLinks.classList.toggle('open', open);
-  menuOverlay.classList.toggle('open', open);
+  if (navLinks) navLinks.classList.toggle('open', open);
+  if (menuOverlay) menuOverlay.classList.toggle('open', open);
 }
-burgerBtn.addEventListener('click', () => toggleMenu(!navLinks.classList.contains('open')));
-menuOverlay.addEventListener('click', () => toggleMenu(false));
+if (burgerBtn) burgerBtn.addEventListener('click', () => toggleMenu(!navLinks.classList.contains('open')));
+if (menuOverlay) menuOverlay.addEventListener('click', () => toggleMenu(false));
 document.querySelectorAll('.nav-link').forEach(link => {
   link.addEventListener('click', () => toggleMenu(false));
 });
 
-// Chargement des données JSON
+// Chargement des jeux
 async function loadGames() {
+  if (!gamesGrid) return;
   try {
     const res = await fetch('games.json');
     allGames = await res.json();
     renderGames();
   } catch (err) {
-    gamesGrid.innerHTML = `<p style="color:#b3b3b3;">Impossible de charger games.json. Vérifie que les fichiers sont bien sur un serveur web ou GitHub Pages.</p>`;
+    gamesGrid.innerHTML = `<p style="color:#b8a68e;">Impossible de charger games.json. Vérifie que le fichier est bien sur GitHub Pages.</p>`;
   }
 }
 
-// Affichage du catalogue filtré
 function renderGames() {
-  const query = searchInput.value.trim().toLowerCase();
+  if (!gamesGrid) return;
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
 
   const filtered = allGames.filter(game => {
     const matchesPlaylist = activeFilter === 'all' || game.playlists.includes(activeFilter);
@@ -58,11 +59,11 @@ function renderGames() {
     return matchesPlaylist && matchesSearch;
   });
 
-  catalogueTitle.textContent = playlistLabels[activeFilter] || 'Catalogue';
-  gamesCount.textContent = `${filtered.length} jeu${filtered.length > 1 ? 'x' : ''}`;
+  if (catalogueTitle) catalogueTitle.textContent = playlistLabels[activeFilter] || 'Catalogue';
+  if (gamesCount) gamesCount.textContent = `${filtered.length} jeu${filtered.length > 1 ? 'x' : ''}`;
 
   if (filtered.length === 0) {
-    gamesGrid.innerHTML = `<p style="color:#b3b3b3;">Aucun jeu trouvé pour cette recherche.</p>`;
+    gamesGrid.innerHTML = `<p style="color:#b8a68e;">Aucun jeu trouvé pour cette recherche.</p>`;
     return;
   }
 
@@ -88,7 +89,6 @@ function renderGames() {
   });
 }
 
-// Appliquer un filtre de playlist
 function setFilter(filter) {
   activeFilter = filter;
   document.querySelectorAll('.pill').forEach(p => {
@@ -100,26 +100,25 @@ function setFilter(filter) {
 document.querySelectorAll('.pill, .playlist-card').forEach(el => {
   el.addEventListener('click', () => {
     setFilter(el.dataset.filter);
-    document.getElementById('catalogue').scrollIntoView({ behavior: 'smooth' });
+    const target = document.getElementById('catalogueTitle');
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
   });
 });
 
-searchInput.addEventListener('input', renderGames);
+if (searchInput) searchInput.addEventListener('input', renderGames);
 
-// Boutons "Mix aléatoire"
 function openRandomGame() {
   if (!allGames.length) return;
   const pick = allGames[Math.floor(Math.random() * allGames.length)];
   openProduct(pick.id);
   toggleMenu(false);
 }
+
 const randomBtn = document.getElementById('randomBtn');
 if (randomBtn) randomBtn.addEventListener('click', openRandomGame);
-const heroRandomBtn = document.getElementById('heroRandomBtn');
-if (heroRandomBtn) heroRandomBtn.addEventListener('click', openRandomGame);
 
-// Page Produit (Modale)
 function openProduct(id) {
+  if (!productModal) return;
   const game = allGames.find(g => g.id === id);
   if (!game) return;
 
@@ -138,23 +137,25 @@ function openProduct(id) {
     .filter(Boolean);
 
   const similarGrid = document.getElementById('similarGrid');
-  if (similar.length > 0) {
-    similarGrid.innerHTML = similar
-      .map(
-        s => `
-        <article class="game-card" data-id="${s.id}">
-          <div class="game-icon">${s.emoji || '🎲'}</div>
-          <div class="game-title">${s.title}</div>
-          <div class="game-meta"><span>👥 ${s.players}</span><span>⏱ ${s.duration}</span></div>
-        </article>
-      `
-      )
-      .join('');
-    similarGrid.querySelectorAll('.game-card').forEach(c => {
-      c.addEventListener('click', () => openProduct(c.dataset.id));
-    });
-  } else {
-    similarGrid.innerHTML = `<p style="color:#b3b3b3;font-size:0.9rem;">Bientôt plus de recommandations similaires.</p>`;
+  if (similarGrid) {
+    if (similar.length > 0) {
+      similarGrid.innerHTML = similar
+        .map(
+          s => `
+          <article class="game-card" data-id="${s.id}">
+            <div class="game-icon">${s.emoji || '🎲'}</div>
+            <div class="game-title">${s.title}</div>
+            <div class="game-meta"><span>👥 ${s.players}</span><span>⏱ ${s.duration}</span></div>
+          </article>
+        `
+        )
+        .join('');
+      similarGrid.querySelectorAll('.game-card').forEach(c => {
+        c.addEventListener('click', () => openProduct(c.dataset.id));
+      });
+    } else {
+      similarGrid.innerHTML = `<p style="color:#b8a68e;font-size:0.9rem;">Bientôt plus de recommandations similaires.</p>`;
+    }
   }
 
   productModal.classList.add('open');
@@ -162,11 +163,13 @@ function openProduct(id) {
 }
 
 function closeProduct() {
+  if (!productModal) return;
   productModal.classList.remove('open');
   productModal.setAttribute('aria-hidden', 'true');
 }
-modalClose.addEventListener('click', closeProduct);
-productBackdrop.addEventListener('click', closeProduct);
+
+if (modalClose) modalClose.addEventListener('click', closeProduct);
+if (productBackdrop) productBackdrop.addEventListener('click', closeProduct);
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeProduct();
 });

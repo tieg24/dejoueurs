@@ -13,18 +13,19 @@ const productModal = document.getElementById('productModal');
 const productBackdrop = document.getElementById('productBackdrop');
 const modalClose = document.getElementById('modalClose');
 
+// Clés alignées exactement avec les data-filter de ton index.html
 const playlistLabels = {
   all: 'Catalogue complet',
-  'soiree-chill': 'Cooconing',
-  'solo-duo': 'Duo',
+  cooconing: 'Cocooning',
+  duo: 'Duo',
   apero: 'Apéro',
-  voyage: 'Spécial Voyage',
+  voyage: 'Voyage',
   'si-tu-as-aime': 'Si tu as aimé...',
   enquete: 'Enquêtes',
-  strategie: 'Stratégie',
-  coop: 'Coopération pure',
+  strategie: 'Stratégies',
+  cooperation: 'Coopération',
   famille: 'En Famille',
-  'nuit-blanche': 'Bluff'
+  bluff: 'Bluff'
 };
 
 // Menu burger mobile
@@ -77,9 +78,9 @@ function renderGames() {
       game => `
       <article class="game-card" data-id="${game.id}">
         <div class="game-icon">
-        ${game.image 
-        ? `<img src="${game.image}" alt="${game.title}" class="game-img" />` 
-        : (game.emoji || '🎲')}
+          ${game.image 
+            ? `<img src="${game.image}" alt="${game.title}" class="game-img" />` 
+            : (game.emoji || '🎲')}
         </div>
         <div class="game-title">${game.title}</div>
         <p class="game-vibe">${game.vibe}</p>
@@ -132,11 +133,12 @@ function openProduct(id) {
   if (!game) return;
 
   const modalCover = document.getElementById('modalCover');
-if (game.image) {
-  modalCover.innerHTML = `<img src="${game.image}" alt="${game.title}" class="modal-img" />`;
-} else {
-  modalCover.textContent = game.emoji || '🎲';
-}
+  if (game.image) {
+    modalCover.innerHTML = `<img src="${game.image}" alt="${game.title}" class="modal-img" />`;
+  } else {
+    modalCover.textContent = game.emoji || '🎲';
+  }
+
   document.getElementById('modalCategory').textContent = playlistLabels[game.playlists[0]] || 'Sélection';
   document.getElementById('modalTitle').textContent = game.title;
   document.getElementById('modalVibe').textContent = game.vibe;
@@ -157,7 +159,11 @@ if (game.image) {
         .map(
           s => `
           <article class="game-card" data-id="${s.id}">
-            <div class="game-icon">${s.emoji || '🎲'}</div>
+            <div class="game-icon">
+              ${s.image 
+                ? `<img src="${s.image}" alt="${s.title}" class="game-img" />` 
+                : (s.emoji || '🎲')}
+            </div>
             <div class="game-title">${s.title}</div>
             <div class="game-meta"><span>👥 ${s.players}</span><span>⏱ ${s.duration}</span></div>
           </article>

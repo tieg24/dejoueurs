@@ -2,13 +2,13 @@
   {
     "id": "sky-team",
     "title": "Sky Team",
-    "image":"image/skyteam2.jpeg",
+    "image": "image/skyteam2.jpeg",
     "emoji": "✈️",
     "players": "2",
     "duration": "15 min",
     "complexity": "Accessible",
     "price_range": "20-30 €",
-    "playlists": ["solo-duo", "voyage", "si-tu-as-aime"],
+    "playlists": ["duo", "voyage", "cooperation", "si-tu-as-aime"],
     "similar_to": ["cascadia", "harmonies", "love-letter"],
     "vibe": "Coopération tendue et silencieuse pour faire atterrir un avion ensemble.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -16,13 +16,13 @@
   {
     "id": "cascadia",
     "title": "Cascadia",
-    "image":"image/cascadia.jpg",
+    "image": "image/cascadia.jpg",
     "emoji": "🌲",
     "players": "1-4",
     "duration": "30-45 min",
     "complexity": "Familial",
     "price_range": "30-40 €",
-    "playlists": ["soiree-chill", "solo-duo"],
+    "playlists": ["cooconing", "duo", "famille"],
     "similar_to": ["harmonies", "azul", "wingspan"],
     "vibe": "Créez un écosystème apaisant du Nord-Ouest américain à base de tuiles.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -35,7 +35,7 @@
     "duration": "30 min",
     "complexity": "Familial",
     "price_range": "30-35 €",
-    "playlists": ["soiree-chill", "solo-duo", "si-tu-as-aime"],
+    "playlists": ["cooconing", "duo", "famille", "si-tu-as-aime"],
     "similar_to": ["cascadia", "azul", "wingspan"],
     "vibe": "Un puzzle poétique en 3D pour bâtir des paysages et accueillir des animaux.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -48,7 +48,7 @@
     "duration": "15 min",
     "complexity": "Facile",
     "price_range": "10-15 €",
-    "playlists": ["voyage", "apero"],
+    "playlists": ["voyage", "apero", "enquete"],
     "similar_to": ["love-letter", "codenames"],
     "vibe": "Un jeu de mémoire et de déduction ultra rapide qui tient dans la poche.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -61,7 +61,7 @@
     "duration": "30-45 min",
     "complexity": "Familial",
     "price_range": "35-45 €",
-    "playlists": ["soiree-chill", "si-tu-as-aime"],
+    "playlists": ["cooconing", "famille", "si-tu-as-aime"],
     "similar_to": ["cascadia", "harmonies", "splendor"],
     "vibe": "Posez de magnifiques carreaux de faïence en bloquant subtilement vos adversaires.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -74,7 +74,7 @@
     "duration": "15 min",
     "complexity": "Accessible",
     "price_range": "15-25 €",
-    "playlists": ["apero"],
+    "playlists": ["apero", "enquete", "famille"],
     "similar_to": ["trio", "love-letter"],
     "vibe": "Faites deviner plusieurs mots en un seul indice dans un duel d'espions.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -87,7 +87,7 @@
     "duration": "30 min",
     "complexity": "Initié",
     "price_range": "25-30 €",
-    "playlists": ["solo-duo", "si-tu-as-aime"],
+    "playlists": ["duo", "strategie", "si-tu-as-aime"],
     "similar_to": ["sky-team", "splendor"],
     "vibe": "Un affrontement stratégique tendu à deux pour bâtir la plus grande civilisation.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -100,7 +100,7 @@
     "duration": "45-70 min",
     "complexity": "Initié",
     "price_range": "50-60 €",
-    "playlists": ["soiree-chill", "solo-duo"],
+    "playlists": ["cooconing", "duo", "strategie"],
     "similar_to": ["cascadia", "harmonies"],
     "vibe": "Attirez les plus beaux oiseaux dans vos réserves naturelles grâce à un moteur de cartes fluide.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -113,7 +113,7 @@
     "duration": "30 min",
     "complexity": "Familial",
     "price_range": "30-35 €",
-    "playlists": ["soiree-chill", "si-tu-as-aime"],
+    "playlists": ["cooconing", "famille", "si-tu-as-aime"],
     "similar_to": ["azul", "7-wonders-duel"],
     "vibe": "Collectionnez des pierres précieuses et bâtissez votre empire marchand en quelques tours.",
     "affiliate_url": "https://www.philibertnet.com/"
@@ -126,7 +126,7 @@
     "duration": "20 min",
     "complexity": "Facile",
     "price_range": "10-15 €",
-    "playlists": ["voyage", "apero"],
+    "playlists": ["voyage", "apero", "bluff"],
     "similar_to": ["trio", "codenames"],
     "vibe": "Un jeu de bluff et de déduction minimaliste de quelques cartes, idéal partout.",
     "affiliate_url": "https://www.philibertnet.com/"

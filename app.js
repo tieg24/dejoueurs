@@ -71,7 +71,11 @@ function renderGames() {
     .map(
       game => `
       <article class="game-card" data-id="${game.id}">
-        <div class="game-icon">${game.emoji || '🎲'}</div>
+        <div class="game-icon">
+        ${game.image 
+        ? `<img src="${game.image}" alt="${game.title}" class="game-img" />` 
+        : (game.emoji || '🎲')}
+        </div>
         <div class="game-title">${game.title}</div>
         <p class="game-vibe">${game.vibe}</p>
         <div class="game-meta">
@@ -122,7 +126,12 @@ function openProduct(id) {
   const game = allGames.find(g => g.id === id);
   if (!game) return;
 
-  document.getElementById('modalCover').textContent = game.emoji || '🎲';
+  const modalCover = document.getElementById('modalCover');
+if (game.image) {
+  modalCover.innerHTML = `<img src="${game.image}" alt="${game.title}" class="modal-img" />`;
+} else {
+  modalCover.textContent = game.emoji || '🎲';
+}
   document.getElementById('modalCategory').textContent = playlistLabels[game.playlists[0]] || 'Sélection';
   document.getElementById('modalTitle').textContent = game.title;
   document.getElementById('modalVibe').textContent = game.vibe;

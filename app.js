@@ -133,7 +133,13 @@ function openProduct(id) {
   if (!game) return;
 
   const modalCover = document.getElementById('modalCover');
-  if (game.image) {
+  if (game.video) {
+    modalCover.innerHTML = `
+      <video class="modal-video" autoplay muted loop playsinline controls>
+        <source src="${game.video}" type="video/mp4">
+      </video>
+    `;
+  } else if (game.image) {
     modalCover.innerHTML = `<img src="${game.image}" alt="${game.title}" class="modal-img" />`;
   } else {
     modalCover.textContent = game.emoji || '🎲';
@@ -184,6 +190,8 @@ function openProduct(id) {
 
 function closeProduct() {
   if (!productModal) return;
+  const modalCover = document.getElementById('modalCover');
+  if (modalCover) modalCover.innerHTML = '';
   productModal.classList.remove('open');
   productModal.setAttribute('aria-hidden', 'true');
 }

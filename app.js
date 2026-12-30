@@ -202,4 +202,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeProduct();
 });
 
+const q = new URLSearchParams(location.search).get('q');
+if (q && searchInput) searchInput.value = q;
 loadGames();

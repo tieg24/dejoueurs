@@ -2,7 +2,7 @@
   {
     "id": "sky-team",
     "title": "Sky Team",
-    "image":"images/games/sky-team.jpg",
+    "image":"image/skyteam.jpeg",
     "emoji": "✈️",
     "players": "2",
     "duration": "15 min",
@@ -16,6 +16,7 @@
   {
     "id": "cascadia",
     "title": "Cascadia",
+    "image":"image/cascadia.jpeg",
     "emoji": "🌲",
     "players": "1-4",
     "duration": "30-45 min",

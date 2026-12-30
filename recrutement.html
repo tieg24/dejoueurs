@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On recrute — Déjoueurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    #candidature { scroll-margin-top: 90px; }
+    .box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .form { display: grid; gap: .9rem; max-width: 640px; margin: 0 auto; }
+    .form label { display: grid; gap: .3rem; font-weight: 600; font-size: .9rem; }
+    .form input, .form select, .form textarea { font: inherit; padding: .65rem .8rem; border: 1px solid var(--border-strong); border-radius: 10px; background: #fff; width: 100%; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">🎲 Déjoueurs</a>
+    </div>
+    <form class="search-wrapper" action="catalogue.html">
+      <input type="text" name="q" placeholder="Rechercher un jeu..." autocomplete="off" />
+    </form>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#playlists" class="nav-link">Playlists</a>
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="chez-vous.html" class="nav-link">Chez vous</a>
+      <a href="au-bureau.html" class="nav-link">Au bureau</a>
+      <a href="recrutement.html" class="nav-link active">On recrute</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <section class="hero-book">
+      <div>
+        <span class="badge-hero">On recrute • Strasbourg & alentours</span>
+        <h1>Envie d’animer<br />avec nous ?</h1>
+        <p>Vous aimez les jeux de société et expliquer les règles ? Rejoignez l’équipe Déjoueurs pour des soirées chez des particuliers ou des animations en entreprise, à Strasbourg et alentours.</p>
+        <div class="hero-actions">
+          <a href="#candidature" class="btn-primary">Envoyer ma candidature</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-note"><strong>1. Vous postulez</strong>Parlez-nous de vous et de vos jeux préférés.</div>
+        <div class="hero-note"><strong>2. On échange</strong>Un premier contact pour faire connaissance.</div>
+        <div class="hero-note"><strong>3. On teste</strong>Vous expliquez un jeu autour d’une table.</div>
+      </div>
+    </section>
+
+    <section class="box" id="candidature">
+      <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
+        <h2>Ma candidature</h2>
+        <input type="hidden" name="_subject" value="Candidature animateur" />
+        <label>Prénom et nom <input type="text" name="nom" required /></label>
+        <label>E-mail <input type="email" name="email" required /></label>
+        <label>Téléphone <input type="tel" name="telephone" /></label>
+        <label>Commune <input type="text" name="commune" required /></label>
+        <label>Je souhaite animer
+          <select name="public">
+            <option>Chez des particuliers</option><option>En entreprise</option><option selected>Les deux</option>
+          </select>
+        </label>
+        <label>Disponibilités <input type="text" name="disponibilites" placeholder="Soirs, week-ends, midis..." required /></label>
+        <label>Moyen de transport <input type="text" name="transport" /></label>
+        <label>Vos 3 jeux préférés <input type="text" name="jeux" required /></label>
+        <label>Votre expérience et vos motivations <textarea name="message" rows="5" required></textarea></label>
+        <p style="font-size:.8rem">Vos informations servent uniquement à étudier votre candidature. Elles sont transmises via Formspree.</p>
+        <button type="submit" class="btn-primary">Envoyer ma candidature</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 Déjoueurs</p></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

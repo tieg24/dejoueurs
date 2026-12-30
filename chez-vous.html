@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chez vous — Déjoueurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .section, #devis { scroll-margin-top: 90px; }
+    .box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .form { display: grid; gap: .9rem; max-width: 640px; margin: 0 auto; }
+    .form label { display: grid; gap: .3rem; font-weight: 600; font-size: .9rem; }
+    .form input, .form select, .form textarea { font: inherit; padding: .65rem .8rem; border: 1px solid var(--border-strong); border-radius: 10px; background: #fff; width: 100%; }
+    details { margin-bottom: .6rem; }
+    summary { cursor: pointer; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">🎲 Déjoueurs</a>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="chez-vous.html" class="nav-link active">Chez vous</a>
+      <a href="au-bureau.html" class="nav-link">Au bureau</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <section class="hero-book">
+      <div>
+        <span class="badge-hero">Strasbourg & Eurométropole • Visio partout</span>
+        <h1>La soirée jeux<br />vient chez vous.</h1>
+        <p>On apporte les jeux, on explique les règles et on anime. Vous n’avez plus qu’à jouer.</p>
+        <div class="hero-actions">
+          <a href="#offres" class="btn-primary">Je suis un particulier</a>
+          <a href="au-bureau.html" class="btn-secondary">Je suis une entreprise</a>
+          <a href="#devis" class="btn-secondary">Demander un devis</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-note"><strong>1. Vous demandez</strong>La date, le nombre de joueurs et vos envies.</div>
+        <div class="hero-note"><strong>2. On confirme</strong>Vous recevez une proposition et son prix.</div>
+        <div class="hero-note"><strong>3. On joue</strong>Chez vous ou en visio.</div>
+      </div>
+    </section>
+
+    <section class="section" id="offres">
+      <div class="section-header"><h2>Nos formules</h2><span class="swipe-hint">Glisser ↔</span></div>
+      <div class="services-grid">
+        <article class="offer-card">
+          <h3>Les règles en visio</h3><span class="offer-price">25 € / 45 min</span>
+          <p>On vous explique un jeu à distance et on lance la première partie.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Règles en visio">Réserver</a>
+        </article>
+        <article class="offer-card featured">
+          <h3>La Soirée</h3><span class="offer-price">De 80 à 120 €</span>
+          <p>2h30 d’animation chez vous, pour 4 à 8 joueurs.</p>
+          <a href="#devis" class="btn-primary" data-formule="La Soirée">Réserver</a>
+        </article>
+        <article class="offer-card">
+          <h3>L’Anniversaire</h3><span class="offer-price">150 €</span>
+          <p>Une animation thématique jusqu’à 12 joueurs.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Anniversaire">Réserver</a>
+        </article>
+        <article class="offer-card">
+          <h3>EVJF / EVG</h3><span class="offer-price">Sur devis</span>
+          <p>Défis, jeux d’ambiance et bluff pour fêter les futurs mariés.</p>
+          <a href="#devis" class="btn-secondary" data-formule="EVJF / EVG">Demander un devis</a>
+        </article>
+        <article class="offer-card">
+          <h3>La Découverte</h3><span class="offer-price">20 € / week-end</span>
+          <p>3 jeux à emporter, avec mémo des règles. Chèque de caution non encaissé.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Location de 3 jeux">Louer</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section box">
+      <h2>Questions fréquentes</h2>
+      <details><summary>Où vous déplacez-vous ?</summary><p>À Strasbourg et dans l’Eurométropole. Ailleurs, pensez à la visio.</p></details>
+      <details><summary>Que faut-il prévoir ?</summary><p>Une table, des chaises et de la bonne humeur.</p></details>
+      <details><summary>Qui anime la soirée ?</summary><p>Moi ou une personne avec qui je travaille.</p></details>
+    </section>
+
+    <section class="section box" id="devis">
+      <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
+        <h2>Demander un devis</h2>
+        <label>Vous êtes
+          <select name="profil"><option>Particulier</option><option>Entreprise</option></select>
+        </label>
+        <label>Formule
+          <select name="formule" id="formule">
+            <option>Règles en visio</option><option selected>La Soirée</option><option>Anniversaire</option><option>EVJF / EVG</option><option>Location de 3 jeux</option>
+          </select>
+        </label>
+        <label>Date souhaitée <input type="date" name="date" required /></label>
+        <label>Nombre de participants <input type="number" name="participants" min="1" required /></label>
+        <label>Commune <input type="text" name="commune" required /></label>
+        <label>E-mail <input type="email" name="email" required /></label>
+        <label>Message <textarea name="message" rows="4"></textarea></label>
+        <p style="font-size:.8rem">Vos informations servent uniquement à répondre à votre demande. Elles sont transmises via Formspree.</p>
+        <button type="submit" class="btn-primary">Envoyer ma demande</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 Déjoueurs</p></footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll('[data-formule]').forEach(b =>
+      b.addEventListener('click', () => {
+        document.getElementById('formule').value = b.dataset.formule;
+      })
+    );
+  </script>
+</body>
+</html>

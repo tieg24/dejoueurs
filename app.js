@@ -15,11 +15,16 @@ const modalClose = document.getElementById('modalClose');
 
 const playlistLabels = {
   all: 'Catalogue complet',
-  'soiree-chill': 'Soirée Chill',
-  'solo-duo': 'Duel Solo & Duo',
+  'soiree-chill': 'Cooconing',
+  'solo-duo': 'Duo',
+  apero: 'Apéro',
   voyage: 'Spécial Voyage',
-  apero: 'Apéro & Taverne',
-  'si-tu-as-aime': 'Si tu as aimé...'
+  'si-tu-as-aime': 'Si tu as aimé...',
+  enquete: 'Enquêtes',
+  strategie: 'Stratégie',
+  coop: 'Coopération pure',
+  famille: 'En Famille',
+  'nuit-blanche': 'Bluff'
 };
 
 // Menu burger mobile

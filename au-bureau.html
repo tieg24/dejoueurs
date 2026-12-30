@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Au bureau — Déjoueurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .section, #devis { scroll-margin-top: 90px; }
+    .box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .form { display: grid; gap: .9rem; max-width: 640px; margin: 0 auto; }
+    .form label { display: grid; gap: .3rem; font-weight: 600; font-size: .9rem; }
+    .form input, .form select, .form textarea { font: inherit; padding: .65rem .8rem; border: 1px solid var(--border-strong); border-radius: 10px; background: #fff; width: 100%; }
+    details { margin-bottom: .6rem; }
+    summary { cursor: pointer; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">🎲 Déjoueurs</a>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="services.html" class="nav-link">Chez vous</a>
+      <a href="au-bureau.html" class="nav-link active">Au bureau</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <section class="hero-book">
+      <div>
+        <span class="badge-hero">Entreprises • Strasbourg & Eurométropole</span>
+        <h1>Faites jouer<br />votre équipe.</h1>
+        <p>Team buildings, afterworks et ludothèque : on apporte les jeux et on anime.</p>
+        <div class="hero-actions">
+          <a href="#offres" class="btn-primary">Je suis une entreprise</a>
+          <a href="services.html" class="btn-secondary">Je suis un particulier</a>
+          <a href="#devis" class="btn-secondary">Demander un devis</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-note"><strong>1. Vous demandez</strong>La date, l’effectif et votre objectif.</div>
+        <div class="hero-note"><strong>2. On propose</strong>Une formule adaptée et un devis.</div>
+        <div class="hero-note"><strong>3. On joue</strong>Dans vos locaux ou le lieu de votre choix.</div>
+      </div>
+    </section>
+
+    <section class="section" id="offres">
+      <div class="section-header"><h2>Nos formules</h2><span class="swipe-hint">Glisser ↔</span></div>
+      <div class="services-grid">
+        <article class="offer-card">
+          <h3>La Pause jeu</h3><span class="offer-price">250 € HT</span>
+          <p>1h30 sur le temps de midi, pour 12 personnes.</p>
+          <a href="#devis" class="btn-secondary" data-formule="La Pause jeu">Demander un devis</a>
+        </article>
+        <article class="offer-card featured">
+          <h3>Team building</h3><span class="offer-price">De 450 à 600 € HT</span>
+          <p>Un tournoi de 2h30 par équipes, de 12 à 20 personnes.</p>
+          <a href="#devis" class="btn-primary" data-formule="Team building">Demander un devis</a>
+        </article>
+        <article class="offer-card">
+          <h3>Afterwork</h3><span class="offer-price">Sur devis</span>
+          <p>Une soirée détendue avec des jeux d’ambiance et un animateur.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Afterwork">Demander un devis</a>
+        </article>
+        <article class="offer-card">
+          <h3>Ludothèque au bureau</h3><span class="offer-price">60 € HT / mois</span>
+          <p>8 jeux en libre accès, renouvelés chaque trimestre.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Ludothèque au bureau">Demander un devis</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section box">
+      <h2>Questions fréquentes</h2>
+      <details><summary>Que faut-il prévoir ?</summary><p>Une salle avec des tables et des chaises.</p></details>
+      <details><summary>Et pour un grand groupe ?</summary><p>Indiquez l’effectif dans votre demande, nous étudierons la formule possible.</p></details>
+    </section>
+
+    <section class="section box" id="devis">
+      <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
+        <h2>Demander un devis</h2>
+        <input type="hidden" name="profil" value="Entreprise" />
+        <label>Entreprise <input type="text" name="entreprise" required /></label>
+        <label>Formule
+          <select name="formule" id="formule">
+            <option>La Pause jeu</option><option selected>Team building</option><option>Afterwork</option><option>Ludothèque au bureau</option>
+          </select>
+        </label>
+        <label>Date souhaitée <input type="date" name="date" required /></label>
+        <label>Nombre de participants <input type="number" name="participants" min="1" required /></label>
+        <label>Commune <input type="text" name="commune" required /></label>
+        <label>E-mail <input type="email" name="email" required /></label>
+        <label>Message <textarea name="message" rows="4"></textarea></label>
+        <p style="font-size:.8rem">Vos informations servent uniquement à répondre à votre demande. Elles sont transmises via Formspree.</p>
+        <button type="submit" class="btn-primary">Envoyer ma demande</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 Déjoueurs</p></footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll('[data-formule]').forEach(b =>
+      b.addEventListener('click', () => {
+        document.getElementById('formule').value = b.dataset.formule;
+      })
+    );
+  </script>
+</body>
+</html>

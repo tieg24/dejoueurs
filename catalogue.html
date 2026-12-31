@@ -4,32 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Catalogue — Déjoueurs</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .7rem; margin-bottom: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; }
+    .filters label { display: grid; gap: .25rem; font-size: .8rem; font-weight: 700; }
+    .filters select, .filters button { font: inherit; font-size: .88rem; padding: .5rem; border: 1px solid var(--border-strong); border-radius: 10px; background: #fff; cursor: pointer; }
+    .filters button { align-self: end; color: var(--forest); }
+  </style>
 </head>
 <body>
   <header class="navbar">
     <div class="nav-left">
-      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
       <a href="index.html" class="logo">🎲 Déjoueurs</a>
     </div>
-
     <div class="search-wrapper">
       <input type="text" id="searchInput" placeholder="Rechercher parmi les jeux..." autocomplete="off" />
     </div>
-
     <nav class="nav-links" id="navLinks">
+      <a href="index.html#playlists" class="nav-link">Playlists</a>
       <a href="catalogue.html" class="nav-link active">Catalogue</a>
-      <a href="chez-vous.html" class="nav-link active">Chez moi</a>
+      <a href="chez-vous.html" class="nav-link">Chez vous</a>
       <a href="au-bureau.html" class="nav-link">Au bureau</a>
       <a href="recrutement.html" class="nav-link">On recrute</a>
     </nav>
   </header>
-
   <div class="menu-overlay" id="menuOverlay"></div>
 
   <main class="container">
@@ -37,27 +37,38 @@
       <div class="section-header">
         <div>
           <h1 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--forest);">Le Catalogue</h1>
-          <p style="color: var(--text-muted); margin-top: 0.25rem;">Tous nos jeux disponibles en découverte, location ou animation.</p>
+          <p style="color: var(--text-muted);">Tous nos jeux disponibles en découverte, location ou animation.</p>
         </div>
         <span class="section-sub" id="gamesCount">0 jeu</span>
       </div>
 
-        <div class="quick-filters" id="quickFilters">
-  <button class="pill active" data-filter="all">Tout voir</button>
-  <button class="pill" data-filter="cocooning">Dimanche cocooning</button>
-  <button class="pill" data-filter="apero">Apéro entre amis</button>
-  <button class="pill" data-filter="famille">Repas de famille</button>
-  <button class="pill" data-filter="midi">Pause de midi</button>
-  <button class="pill" data-filter="voyage">Voyage</button>
-  <button class="pill" data-filter="enquete">Mène l’enquête</button>
-  <button class="pill" data-filter="strategie">Stratégie</button>
-  <button class="pill" data-filter="bluff">Bluff</button>
-  <button class="pill" data-filter="amoureux">Soirée en amoureux</button>
-  <button class="pill" data-filter="coop">Coop’</button>
-  <button class="pill" data-filter="pluie">Jour de pluie</button>
-  <button class="pill" data-filter="soleil">Jour de soleil</button>
-  <button class="pill" data-filter="tablee">Grande tablée</button>
-</div>
+      <div class="quick-filters">
+        <button class="pill active" data-filter="all">Tout voir</button>
+        <button class="pill" data-filter="cocooning">Dimanche cocooning</button>
+        <button class="pill" data-filter="apero">Apéro entre amis</button>
+        <button class="pill" data-filter="famille">Repas de famille</button>
+        <button class="pill" data-filter="midi">Pause de midi</button>
+        <button class="pill" data-filter="voyage">Voyage</button>
+        <button class="pill" data-filter="enquete">Mène l’enquête</button>
+        <button class="pill" data-filter="strategie">Stratégie</button>
+        <button class="pill" data-filter="bluff">Bluff</button>
+        <button class="pill" data-filter="amoureux">Soirée en amoureux</button>
+        <button class="pill" data-filter="coop">Coop’</button>
+        <button class="pill" data-filter="pluie">Jour de pluie</button>
+        <button class="pill" data-filter="soleil">Jour de soleil</button>
+        <button class="pill" data-filter="tablee">Grande tablée</button>
+      </div>
+
+      <div class="filters">
+        <label>👥 Joueurs<select id="f-joueurs"><option value="">Tous</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 et plus</option></select></label>
+        <label>⏱ Durée<select id="f-duree"><option value="">Toutes</option><option value="court">20 min max</option><option value="moyen">21 à 45 min</option><option value="long">Plus de 45 min</option></select></label>
+        <label>⚡ Difficulté<select id="f-difficulte"><option value="">Toutes</option><option value="facile">Facile</option><option value="inter">Intermédiaire</option><option value="initie">Initié</option></select></label>
+        <label>🎂 Âge du plus jeune<select id="f-age"><option value="">Tous</option><option value="6">6 ans</option><option value="8">8 ans</option><option value="10">10 ans</option><option value="14">14 ans et plus</option></select></label>
+        <label>💶 Budget<select id="f-budget"><option value="">Tous</option><option value="petit">Moins de 20 €</option><option value="moyen">20 à 35 €</option><option value="grand">Plus de 35 €</option></select></label>
+        <label>🔥 Ambiance<select id="f-ambiance"><option value="">Toutes</option><option value="calme">Calme</option><option value="animee">Animée</option><option value="survoltee">Survoltée</option></select></label>
+        <label>📖 Règles<select id="f-regles"><option value="">Toutes</option><option value="2">2 minutes</option><option value="10">10 minutes</option><option value="long">On s’installe</option></select></label>
+        <button type="button" id="resetFilters">Réinitialiser</button>
+      </div>
 
       <h2 id="catalogueTitle" style="font-size: 1.3rem; margin-bottom: 1.2rem; color: var(--forest);">Catalogue complet</h2>
       <div class="games-grid" id="gamesGrid"></div>
@@ -75,13 +86,10 @@
           <h2 id="modalTitle">Titre du jeu</h2>
           <p class="product-vibe" id="modalVibe">Description...</p>
           <div class="product-meta">
-            <span id="modalPlayers">👥 2 joueurs</span>
-            <span id="modalDuration">⏱ 15 min</span>
-            <span id="modalComplexity">⚡ Accessible</span>
-            <span id="modalPrice">💶 20-30 €</span>
+            <span id="modalPlayers"></span><span id="modalDuration"></span><span id="modalComplexity"></span><span id="modalPrice"></span>
           </div>
           <div class="product-actions">
-            <a href="services.html" class="btn-primary">📜 Emprunter ce jeu</a>
+            <a href="chez-vous.html#devis" class="btn-primary">📜 Emprunter ce jeu</a>
             <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalBuyBtn">Voir sur Philibert</a>
           </div>
         </div>
@@ -93,10 +101,7 @@
     </div>
   </div>
 
-  <footer class="footer">
-    <p>© 2026 Déjoueurs — Animations & Prêts de jeux de société.</p>
-  </footer>
-
+  <footer class="footer"><p>© 2026 Déjoueurs — Animations & Prêts de jeux de société.</p></footer>
   <script src="app.js"></script>
 </body>
 </html>

@@ -54,30 +54,36 @@
     </section>
 
     <section class="section" id="offres">
-      <div class="section-header"><h2>Nos formules</h2><span class="swipe-hint">Glisser ↔</span></div>
-      <div class="services-grid">
-        <article class="offer-card">
-          <h3>La Pause jeu</h3><span class="offer-price">250 € HT</span>
-          <p>1h30 sur le temps de midi, pour 12 personnes.</p>
-          <a href="#devis" class="btn-secondary" data-formule="La Pause jeu">Demander un devis</a>
-        </article>
-        <article class="offer-card featured">
-          <h3>Team building</h3><span class="offer-price">De 450 à 600 € HT</span>
-          <p>Un tournoi de 2h30 par équipes, de 12 à 20 personnes.</p>
-          <a href="#devis" class="btn-primary" data-formule="Team building">Demander un devis</a>
-        </article>
-        <article class="offer-card">
-          <h3>Afterwork</h3><span class="offer-price">Sur devis</span>
-          <p>Une soirée détendue avec des jeux d’ambiance et un animateur.</p>
-          <a href="#devis" class="btn-secondary" data-formule="Afterwork">Demander un devis</a>
-        </article>
-        <article class="offer-card">
-          <h3>Ludothèque au bureau</h3><span class="offer-price">60 € HT / mois</span>
-          <p>8 jeux en libre accès, renouvelés chaque trimestre.</p>
-          <a href="#devis" class="btn-secondary" data-formule="Ludothèque au bureau">Demander un devis</a>
-        </article>
-      </div>
-    </section>
+  <style>
+    @media (min-width: 821px) { #offres .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    #offres .offer-badge + .offer-top { margin-top: 1.4rem; }
+  </style>
+  <div class="section-header"><h2>Nos formules</h2><span class="swipe-hint">Glisser ↔</span></div>
+  <div class="services-grid">
+    <article class="offer-card featured">
+      <span class="offer-badge">Coup de cœur</span>
+      <div class="offer-top"><div class="card-icon">⏱️</div><div><h3>La Pause jeu</h3><span class="offer-price">250 € HT</span></div></div>
+      <p>1h30 de jeux sur le temps de midi.</p>
+      <a href="#devis" class="btn-primary" data-formule="La Pause jeu">Demander un devis</a>
+    </article>
+    <article class="offer-card">
+      <div class="offer-top"><div class="card-icon">🏆</div><div><h3>Team building</h3><span class="offer-price">De 450 à 600 € HT</span></div></div>
+      <p>Un tournoi de 2h30 par équipes, de 12 à 20 personnes.</p>
+      <a href="#devis" class="btn-secondary" data-formule="Team building">Demander un devis</a>
+    </article>
+    <article class="offer-card">
+      <div class="offer-top"><div class="card-icon">🍻</div><div><h3>Afterwork</h3><span class="offer-price">Sur devis</span></div></div>
+      <p>Une soirée détendue avec des jeux d’ambiance et un animateur.</p>
+      <a href="#devis" class="btn-secondary" data-formule="Afterwork">Demander un devis</a>
+    </article>
+    <article class="offer-card featured">
+      <span class="offer-badge">Populaire</span>
+      <div class="offer-top"><div class="card-icon">📚</div><div><h3>Ludothèque au bureau</h3><span class="offer-price">60 € HT / mois</span></div></div>
+      <p>8 jeux en libre accès, renouvelés chaque trimestre.</p>
+      <a href="#devis" class="btn-primary" data-formule="Ludothèque au bureau">Demander un devis</a>
+    </article>
+  </div>
+</section>
 
     <section class="section box">
       <h2>Questions fréquentes</h2>

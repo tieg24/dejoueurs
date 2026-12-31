@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Déjoueurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .blog-toolbar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: .6rem;
+      margin-bottom: 1.5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: .8rem;
+    }
+    .blog-toolbar input,
+    .blog-toolbar select {
+      font: inherit;
+      font-size: .88rem;
+      padding: .55rem .75rem;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .article-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .article-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .08);
+    }
+
+    .article-cover {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      object-fit: cover;
+      background: var(--bg-soft, #f3f1ec);
+      display: block;
+    }
+
+    .article-body {
+      display: flex;
+      flex-direction: column;
+      gap: .6rem;
+      padding: 1.1rem;
+      flex: 1;
+    }
+
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      align-items: center;
+      font-size: .78rem;
+      color: var(--text-muted);
+    }
+    .article-tag {
+      background: var(--bg-soft, #eef2ee);
+      color: var(--forest);
+      font-weight: 700;
+      padding: .2rem .55rem;
+      border-radius: 999px;
+      font-size: .74rem;
+    }
+
+    .article-card h2 {
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: var(--forest);
+    }
+    .article-excerpt {
+      font-size: .92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      flex: 1;
+    }
+    .article-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .5rem;
+      padding-top: .5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-full-content {
+      display: none;
+    }
+
+    .article-modal-body {
+      display: grid;
+      gap: 1rem;
+      line-height: 1.65;
+    }
+    .article-modal-body h3 {
+      color: var(--forest);
+      margin-top: .4rem;
+    }
+
+    @media (max-width: 960px) {
+      .blog-toolbar {
+        grid-template-columns: 1fr;
+      }
+      .articles-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">🎲 Déjoueurs</a>
+    </div>
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" placeholder="Rechercher un jeu ou une quête..." autocomplete="off" />
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="chez-vous.html" class="nav-link">Chez vous</a>
+      <a href="au-bureau.html" class="nav-link">Au bureau</a>
+      <a href="blog.html" class="nav-link active">Blog</a>
+      <a href="recrutement.html" class="nav-link">On recrute</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h1 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--forest);">Le Journal de la Guilde</h1>
+          <p style="color: var(--text-muted);">Carnets de parties, conseils d’animateurs et sélections pour vos soirées jeux.</p>
+        </div>
+        <span class="section-sub" id="articlesCount">3 articles</span>
+      </div>
+
+      <div class="quick-filters" id="blogFilters">
+        <button class="pill active" data-category="all">Tout voir</button>
+        <button class="pill" data-category="playlists">Playlists & Sélections</button>
+        <button class="pill" data-category="regles">Règles & Astuces</button>
+        <button class="pill" data-category="soirees">Soirées & Bureau</button>
+        <button class="pill" data-category="coulisses">Coulisses</button>
+      </div>
+
+      <div class="blog-toolbar">
+        <input type="search" id="blogSearch" placeholder="Filtrer les articles par titre, jeu ou mot-clé..." autocomplete="off" />
+        <select id="blogSort" aria-label="Trier les articles">
+          <option value="newest">Plus récents</option>
+          <option value="oldest">Plus anciens</option>
+        </select>
+      </div>
+
+      <div class="articles-grid" id="articlesGrid">
+        <!-- ENCART 1 : modèle à dupliquer pour chaque nouvel article -->
+        <article class="article-card" data-category="playlists" data-date="2026-12-20">
+          <img
+            src="image/skyteam.jpg"
+            alt="Boîte du jeu Sky Team mise en scène sur une table en bois"
+            class="article-cover"
+          />
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Playlists & Sélections</span>
+              <span>20 déc. 2026</span>
+              <span>• 4 min</span>
+            </div>
+            <h2>Titre de votre article #1 (ex. : 5 jeux à 2 pour une soirée calme)</h2>
+            <p class="article-excerpt">
+              Rédigez ici un court chapeau d’accroche qui résume l’article et donne envie de cliquer.
+            </p>
+            <div class="article-footer">
+              <span class="section-sub">Par l’équipe Déjoueurs</span>
+              <button type="button" class="btn-secondary open-article">Lire l’article</button>
+            </div>
+          </div>
+          <div class="article-full-content">
+            <p>Premier paragraphe complet de l’article. Présentez le contexte, la vibe recherchée et pour qui il est fait.</p>
+            <h3>Ce qu’on a aimé</h3>
+            <p>Détaillez vos impressions, les mécaniques clés ou les anecdotes de table à Strasbourg.</p>
+            <h3>À emprunter dans la guilde</h3>
+            <p>Mentionnez les jeux liés (ex. : Sky Team, Harmonies) et renvoyez vers <a href="catalogue.html">le catalogue</a>.</p>
+          </div>
+        </article>
+
+        <!-- ENCART 2 -->
+        <article class="article-card" data-category="regles" data-date="2026-12-12">
+          <img
+            src="image/harmonies.jpg"
+            alt="Boîte du jeu Harmonies mise en scène sur une table en bois"
+            class="article-cover"
+          />
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Règles & Astuces</span>
+              <span>12 déc. 2026</span>
+              <span>• 3 min</span>
+            </div>
+            <h2>Titre de votre article #2 (ex. : Expliquer un jeu en 2 minutes)</h2>
+            <p class="article-excerpt">
+              Votre structure d’animateur pour éviter les 20 minutes de lecture de livret avant la première pose.
+            </p>
+            <div class="article-footer">
+              <span class="section-sub">Par l’équipe Déjoueurs</span>
+              <button type="button" class="btn-secondary open-article">Lire l’article</button>
+            </div>
+          </div>
+          <div class="article-full-content">
+            <p>Commencez par l’objectif de la partie en une phrase simple.</p>
+            <h3>Les 3 points clés</h3>
+            <p>Tour de jeu, condition de victoire et exceptions à garder pour plus tard.</p>
+          </div>
+        </article>
+
+        <!-- ENCART 3 -->
+        <article class="article-card" data-category="soirees" data-date="2026-12-03">
+          <img
+            src="image/azul.jpg"
+            alt="Boîte du jeu Azul mise en scène sur une table en bois"
+            class="article-cover"
+          />
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Soirées & Bureau</span>
+              <span>3 déc. 2026</span>
+              <span>• 5 min</span>
+            </div>
+            <h2>Titre de votre article #3 (ex. : Organiser une pause jeu au bureau)</h2>
+            <p class="article-excerpt">
+              Formats courts, rotation des équipes et choix des boîtes pour fédérer sans bloquer l’après-midi.
+            </p>
+            <div class="article-footer">
+              <span class="section-sub">Par l’équipe Déjoueurs</span>
+              <button type="button" class="btn-secondary open-article">Lire l’article</button>
+            </div>
+          </div>
+          <div class="article-full-content">
+            <p>Retour d’expérience sur les formats de 45 à 90 minutes en entreprise.</p>
+            <p>Besoin d’un accompagnement ? Consultez la page <a href="au-bureau.html">Au bureau</a>.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="product-modal" id="articleModal" aria-hidden="true">
+    <div class="product-backdrop" id="articleBackdrop"></div>
+    <div class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle">
+      <button class="modal-close" id="articleModalClose" aria-label="Fermer l’article">✕</button>
+      <div class="article-modal-body">
+        <div class="article-meta" id="articleModalMeta"></div>
+        <h2 id="articleModalTitle" style="color: var(--forest);"></h2>
+        <div id="articleModalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><p>© 2026 Déjoueurs — Animations & Prêts de jeux de société.</p></footer>
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const pills = Array.from(document.querySelectorAll('#blogFilters .pill'));
+      const searchEl = document.getElementById('blogSearch');
+      const sortEl = document.getElementById('blogSort');
+      const grid = document.getElementById('articlesGrid');
+      const cards = Array.from(grid.querySelectorAll('.article-card'));
+      const countEl = document.getElementById('articlesCount');
+
+      let activeCategory = 'all';
+
+      function applyFilters() {
+        const q = (searchEl.value || '').trim().toLowerCase();
+        const sorted = [...cards].sort((a, b) => {
+          const da = a.dataset.date || '';
+          const db = b.dataset.date || '';
+          return sortEl.value === 'oldest' ? da.localeCompare(db) : db.localeCompare(da);
+        });
+        sorted.forEach((card) => grid.appendChild(card));
+
+        let visible = 0;
+        sorted.forEach((card) => {
+          const matchCat = activeCategory === 'all' || card.dataset.category === activeCategory;
+          const matchText = !q || card.textContent.toLowerCase().includes(q);
+          const show = matchCat && matchText;
+          card.style.display = show ? '' : 'none';
+          if (show) visible += 1;
+        });
+        countEl.textContent = visible + (visible > 1 ? ' articles' : ' article');
+      }
+
+      pills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          pills.forEach((p) => p.classList.remove('active'));
+          pill.classList.add('active');
+          activeCategory = pill.dataset.category;
+          applyFilters();
+        });
+      });
+      searchEl.addEventListener('input', applyFilters);
+      sortEl.addEventListener('change', applyFilters);
+
+      const modal = document.getElementById('articleModal');
+      const backdrop = document.getElementById('articleBackdrop');
+      const closeBtn = document.getElementById('articleModalClose');
+      const modalMeta = document.getElementById('articleModalMeta');
+      const modalTitle = document.getElementById('articleModalTitle');
+      const modalContent = document.getElementById('articleModalContent');
+
+      function closeModal() {
+        modal.setAttribute('aria-hidden', 'true');
+        modal.classList.remove('open');
+      }
+
+      grid.addEventListener('click', (e) => {
+        const btn = e.target.closest('.open-article');
+        if (!btn) return;
+        const card = btn.closest('.article-card');
+        modalMeta.innerHTML = card.querySelector('.article-meta').innerHTML;
+        modalTitle.textContent = card.querySelector('h2').textContent;
+        modalContent.innerHTML = card.querySelector('.article-full-content').innerHTML;
+        modal.setAttribute('aria-hidden', 'false');
+        modal.classList.add('open');
+      });
+
+      backdrop.addEventListener('click', closeModal);
+      closeBtn.addEventListener('click', closeModal);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>

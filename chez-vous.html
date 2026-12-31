@@ -15,6 +15,8 @@
     .form input, .form select, .form textarea { font: inherit; padding: .65rem .8rem; border: 1px solid var(--border-strong); border-radius: 10px; background: #fff; width: 100%; }
     details { margin-bottom: .6rem; }
     summary { cursor: pointer; font-weight: 700; }
+    .offer-badge + .offer-top { margin-top: 1.4rem; }
+    #recrutement { background: var(--bg-card); }
   </style>
 </head>
 <body>
@@ -24,9 +26,10 @@
       <a href="index.html" class="logo">🎲 Déjoueurs</a>
     </div>
     <form class="search-wrapper" action="catalogue.html">
-  <input type="text" name="q" placeholder="Rechercher un jeu..." autocomplete="off" />
-</form>
+      <input type="text" name="q" placeholder="Rechercher un jeu..." autocomplete="off" />
+    </form>
     <nav class="nav-links" id="navLinks">
+      <a href="index.html#playlists" class="nav-link">Playlists</a>
       <a href="catalogue.html" class="nav-link">Catalogue</a>
       <a href="chez-vous.html" class="nav-link active">Chez vous</a>
       <a href="au-bureau.html" class="nav-link">Au bureau</a>
@@ -42,9 +45,8 @@
         <h1>La soirée jeux<br />vient chez vous.</h1>
         <p>On apporte les jeux, on explique les règles et on anime. Vous n’avez plus qu’à jouer.</p>
         <div class="hero-actions">
+          <a href="#devis" class="btn-primary">Demander un devis</a>
           <a href="#offres" class="btn-secondary">Voir les formules</a>
-         <a href="#devis" class="btn-primary">Demander un devis</a>
-      </div>
         </div>
       </div>
       <div class="hero-right">
@@ -57,30 +59,37 @@
     <section class="section" id="offres">
       <div class="section-header"><h2>Nos formules</h2><span class="swipe-hint">Glisser ↔</span></div>
       <div class="services-grid">
-        <article class="offer-card">
-          <h3>Les règles en visio</h3><span class="offer-price">25 € / 45 min</span>
-          <p>On vous explique un jeu à distance et on lance la première partie.</p>
-          <a href="#devis" class="btn-secondary" data-formule="Règles en visio">Réserver</a>
-        </article>
         <article class="offer-card featured">
-          <h3>La Soirée</h3><span class="offer-price">De 80 à 120 €</span>
-          <p>2h30 d’animation chez vous, pour 4 à 8 joueurs.</p>
-          <a href="#devis" class="btn-primary" data-formule="La Soirée">Réserver</a>
+          <span class="offer-badge">Populaire</span>
+          <div class="offer-top"><div class="card-icon">👑</div><div><h3>Anniversaire adulte</h3><span class="offer-price">Dès 180 € / soirée</span></div></div>
+          <p>2h30 de jeux d’ambiance animés, pour 6 à 12 joueurs.</p>
+          <a href="#devis" class="btn-primary" data-formule="Anniversaire adulte">Réserver</a>
         </article>
         <article class="offer-card">
-          <h3>L’Anniversaire</h3><span class="offer-price">150 €</span>
-          <p>Une animation thématique jusqu’à 12 joueurs.</p>
-          <a href="#devis" class="btn-secondary" data-formule="Anniversaire">Réserver</a>
+          <div class="offer-top"><div class="card-icon">🎈</div><div><h3>Anniversaire enfant</h3><span class="offer-price">Dès 150 €</span></div></div>
+          <p>2h de jeux adaptés à l’âge, avec un adulte de la famille présent.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Anniversaire enfant">Réserver</a>
         </article>
         <article class="offer-card">
-          <h3>EVJF / EVG</h3><span class="offer-price">Sur devis</span>
-          <p>Défis, jeux d’ambiance et bluff pour fêter les futurs mariés.</p>
+          <div class="offer-top"><div class="card-icon">💍</div><div><h3>EVJF / EVG</h3><span class="offer-price">Dès 220 €</span></div></div>
+          <p>Défis par équipes et épreuves pour fêter les futurs mariés.</p>
           <a href="#devis" class="btn-secondary" data-formule="EVJF / EVG">Demander un devis</a>
         </article>
         <article class="offer-card">
-          <h3>La Découverte</h3><span class="offer-price">20 € / week-end</span>
-          <p>3 jeux à emporter, avec mémo des règles. Chèque de caution non encaissé.</p>
-          <a href="#devis" class="btn-secondary" data-formule="Location de 3 jeux">Louer</a>
+          <div class="offer-top"><div class="card-icon">🍻</div><div><h3>Soirée entre amis</h3><span class="offer-price">Dès 120 € / soirée</span></div></div>
+          <p>2h30 de parties animées et de règles expliquées, pour 4 à 8 joueurs.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Soirée entre amis">Réserver</a>
+        </article>
+        <article class="offer-card">
+          <div class="offer-top"><div class="card-icon">📦</div><div><h3>La Box mensuelle</h3><span class="offer-price">25 € / mois</span></div></div>
+          <p>3 jeux à découvrir, échangés chaque mois, avec leurs mémos de règles.</p>
+          <a href="#devis" class="btn-secondary" data-formule="Box mensuelle">M’abonner</a>
+        </article>
+        <article class="offer-card featured">
+          <span class="offer-badge">Coup de cœur</span>
+          <div class="offer-top"><div class="card-icon">💻</div><div><h3>Règles en visio</h3><span class="offer-price">10 € / jeu</span></div></div>
+          <p>On vous explique les règles à distance, pour jouer sans lire la notice.</p>
+          <a href="#devis" class="btn-primary" data-formule="Règles en visio">Réserver</a>
         </article>
       </div>
     </section>
@@ -95,17 +104,16 @@
     <section class="section box" id="devis">
       <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
         <h2>Demander un devis</h2>
-        <label>Vous êtes
-          <select name="profil"><option>Particulier</option><option>Entreprise</option></select>
-        </label>
+        <input type="hidden" name="profil" value="Particulier" />
         <label>Formule
           <select name="formule" id="formule">
-            <option>Règles en visio</option><option selected>La Soirée</option><option>Anniversaire</option><option>EVJF / EVG</option><option>Location de 3 jeux</option>
+            <option>Anniversaire adulte</option><option>Anniversaire enfant</option><option>EVJF / EVG</option><option>Soirée entre amis</option><option>Box mensuelle</option><option>Règles en visio</option>
           </select>
         </label>
         <label>Date souhaitée <input type="date" name="date" required /></label>
         <label>Nombre de participants <input type="number" name="participants" min="1" required /></label>
         <label>Commune <input type="text" name="commune" required /></label>
+        <label>Jeu souhaité <input type="text" name="jeu" /></label>
         <label>E-mail <input type="email" name="email" required /></label>
         <label>Message <textarea name="message" rows="4"></textarea></label>
         <p style="font-size:.8rem">Vos informations servent uniquement à répondre à votre demande. Elles sont transmises via Formspree.</p>
@@ -115,10 +123,8 @@
 
     <section class="section info-banner" id="recrutement">
       <h3>Envie d’animer avec nous ?</h3>
-      <p>Vous aimez les jeux de société et expliquer les règles ? Rejoignez l’équipe Déjoueurs pour des soirées chez des particuliers ou des animations en entreprise, à Strasbourg et alentours.</p>
-      <p style="margin-top: 1rem;">
-        <a class="btn-primary" href="mailto:VOTRE_EMAIL?subject=Devenir%20animateur">Devenir animateur</a>
-      </p>
+      <p>Rejoignez l’équipe Déjoueurs à Strasbourg et alentours.</p>
+      <p style="margin-top: 1rem;"><a class="btn-primary" href="recrutement.html">Devenir animateur</a></p>
     </section>
   </main>
 

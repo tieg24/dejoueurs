@@ -8,10 +8,20 @@
     "duration": "15 min",
     "complexity": "Accessible",
     "price_range": "20-30 €",
-    "playlists": ["duo", "voyage", "cooperation", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "harmonies", "love-letter"],
+    "playlists": [
+      "amoureux",
+      "coop"
+    ],
+    "similar_to": [
+      "cascadia",
+      "harmonies",
+      "love-letter"
+    ],
     "vibe": "Coopération tendue et silencieuse pour faire atterrir un avion ensemble.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 14,
+    "ambiance": "calme",
+    "regles": "10"
   },
   {
     "id": "cascadia",
@@ -22,10 +32,21 @@
     "duration": "30-45 min",
     "complexity": "Familial",
     "price_range": "30-40 €",
-    "playlists": ["cooconing", "duo", "famille"],
-    "similar_to": ["harmonies", "azul", "wingspan"],
+    "playlists": [
+      "cocooning",
+      "famille",
+      "pluie"
+    ],
+    "similar_to": [
+      "harmonies",
+      "azul",
+      "wingspan"
+    ],
     "vibe": "Créez un écosystème apaisant du Nord-Ouest américain à base de tuiles.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "10"
   },
   {
     "id": "harmonies",
@@ -36,10 +57,20 @@
     "duration": "30 min",
     "complexity": "Familial",
     "price_range": "30-35 €",
-    "playlists": ["cooconing", "duo", "famille", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "azul", "wingspan"],
+    "playlists": [
+      "cocooning",
+      "famille"
+    ],
+    "similar_to": [
+      "cascadia",
+      "azul",
+      "wingspan"
+    ],
     "vibe": "Un puzzle poétique en 3D pour bâtir des paysages et accueillir des animaux.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "10"
   },
   {
     "id": "trio",
@@ -49,10 +80,21 @@
     "duration": "15 min",
     "complexity": "Facile",
     "price_range": "10-15 €",
-    "playlists": ["voyage", "apero", "enquete"],
-    "similar_to": ["love-letter", "codenames"],
+    "playlists": [
+      "apero",
+      "midi",
+      "voyage",
+      "soleil"
+    ],
+    "similar_to": [
+      "love-letter",
+      "codenames"
+    ],
     "vibe": "Un jeu de mémoire et de déduction ultra rapide qui tient dans la poche.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 6,
+    "ambiance": "animee",
+    "regles": "2"
   },
   {
     "id": "azul",
@@ -62,10 +104,21 @@
     "duration": "30-45 min",
     "complexity": "Familial",
     "price_range": "35-45 €",
-    "playlists": ["cooconing", "famille", "si-tu-as-aime"],
-    "similar_to": ["cascadia", "harmonies", "splendor"],
+    "playlists": [
+      "famille",
+      "strategie",
+      "soleil"
+    ],
+    "similar_to": [
+      "cascadia",
+      "harmonies",
+      "splendor"
+    ],
     "vibe": "Posez de magnifiques carreaux de faïence en bloquant subtilement vos adversaires.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "10"
   },
   {
     "id": "codenames",
@@ -75,10 +128,22 @@
     "duration": "15 min",
     "complexity": "Accessible",
     "price_range": "15-25 €",
-    "playlists": ["apero", "enquete", "famille"],
-    "similar_to": ["trio", "love-letter"],
+    "playlists": [
+      "apero",
+      "famille",
+      "enquete",
+      "tablee",
+      "soleil"
+    ],
+    "similar_to": [
+      "trio",
+      "love-letter"
+    ],
     "vibe": "Faites deviner plusieurs mots en un seul indice dans un duel d'espions.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 14,
+    "ambiance": "survoltee",
+    "regles": "2"
   },
   {
     "id": "7-wonders-duel",
@@ -88,10 +153,19 @@
     "duration": "30 min",
     "complexity": "Initié",
     "price_range": "25-30 €",
-    "playlists": ["duo", "strategie", "si-tu-as-aime"],
-    "similar_to": ["sky-team", "splendor"],
+    "playlists": [
+      "amoureux",
+      "strategie"
+    ],
+    "similar_to": [
+      "sky-team",
+      "splendor"
+    ],
     "vibe": "Un affrontement stratégique tendu à deux pour bâtir la plus grande civilisation.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "long"
   },
   {
     "id": "wingspan",
@@ -101,10 +175,20 @@
     "duration": "45-70 min",
     "complexity": "Initié",
     "price_range": "50-60 €",
-    "playlists": ["cooconing", "duo", "strategie"],
-    "similar_to": ["cascadia", "harmonies"],
+    "playlists": [
+      "cocooning",
+      "strategie",
+      "pluie"
+    ],
+    "similar_to": [
+      "cascadia",
+      "harmonies"
+    ],
     "vibe": "Attirez les plus beaux oiseaux dans vos réserves naturelles grâce à un moteur de cartes fluide.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "long"
   },
   {
     "id": "splendor",
@@ -114,10 +198,20 @@
     "duration": "30 min",
     "complexity": "Familial",
     "price_range": "30-35 €",
-    "playlists": ["cooconing", "famille", "si-tu-as-aime"],
-    "similar_to": ["azul", "7-wonders-duel"],
+    "playlists": [
+      "strategie",
+      "famille",
+      "pluie"
+    ],
+    "similar_to": [
+      "azul",
+      "7-wonders-duel"
+    ],
     "vibe": "Collectionnez des pierres précieuses et bâtissez votre empire marchand en quelques tours.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "10"
   },
   {
     "id": "love-letter",
@@ -127,9 +221,512 @@
     "duration": "20 min",
     "complexity": "Facile",
     "price_range": "10-15 €",
-    "playlists": ["voyage", "apero", "bluff"],
-    "similar_to": ["trio", "codenames"],
+    "playlists": [
+      "apero",
+      "midi",
+      "voyage",
+      "bluff",
+      "enquete",
+      "soleil"
+    ],
+    "similar_to": [
+      "trio",
+      "codenames"
+    ],
     "vibe": "Un jeu de bluff et de déduction minimaliste de quelques cartes, idéal partout.",
+    "affiliate_url": "https://www.philibertnet.com/",
+    "age": 10,
+    "ambiance": "animee",
+    "regles": "2"
+  },
+  {
+    "id": "skyjo",
+    "title": "Skyjo",
+    "emoji": "🔢",
+    "age": 8,
+    "ambiance": "animee",
+    "regles": "2",
+    "players": "2-8",
+    "duration": "30 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": [
+      "apero",
+      "famille",
+      "midi",
+      "voyage",
+      "tablee",
+      "soleil"
+    ],
+    "similar_to": [
+      "dobble",
+      "uno",
+      "trio"
+    ],
+    "vibe": "Retournez et échangez vos cartes pour finir avec le moins de points.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "dobble",
+    "title": "Dobble",
+    "emoji": "👁️",
+    "age": 6,
+    "ambiance": "survoltee",
+    "regles": "2",
+    "players": "2-8",
+    "duration": "15 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": [
+      "famille",
+      "midi",
+      "voyage",
+      "tablee",
+      "soleil"
+    ],
+    "similar_to": [
+      "skyjo",
+      "uno",
+      "trio"
+    ],
+    "vibe": "Repérez avant les autres le symbole commun à deux cartes.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "uno",
+    "title": "Uno",
+    "emoji": "🟥",
+    "age": 7,
+    "ambiance": "animee",
+    "regles": "2",
+    "players": "2-10",
+    "duration": "20 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": [
+      "apero",
+      "famille",
+      "voyage",
+      "tablee",
+      "soleil"
+    ],
+    "similar_to": [
+      "skyjo",
+      "codenames",
+      "dobble"
+    ],
+    "vibe": "Videz votre main à coups de couleurs, de chiffres et de coups bas.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "6-qui-prend",
+    "title": "6 qui prend !",
+    "emoji": "🐮",
+    "age": 10,
+    "ambiance": "animee",
+    "regles": "2",
+    "players": "2-10",
+    "duration": "30 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": [
+      "apero",
+      "famille",
+      "bluff",
+      "tablee"
+    ],
+    "similar_to": [
+      "codenames",
+      "skyjo",
+      "uno"
+    ],
+    "vibe": "Posez vos cartes sans ramasser la rangée et ses têtes de bœuf.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "loups-garous",
+    "title": "Les Loups-Garous de Thiercelieux",
+    "emoji": "🐺",
+    "age": 10,
+    "ambiance": "survoltee",
+    "regles": "10",
+    "players": "8-18",
+    "duration": "30 min",
+    "complexity": "Accessible",
+    "price_range": "10-15 €",
+    "playlists": [
+      "bluff",
+      "enquete",
+      "tablee",
+      "soleil"
+    ],
+    "similar_to": [
+      "codenames",
+      "love-letter",
+      "skyjo"
+    ],
+    "vibe": "Démasquez les loups avant qu’ils ne dévorent tout le village.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "times-up",
+    "title": "Time’s Up !",
+    "emoji": "⏳",
+    "age": 12,
+    "ambiance": "survoltee",
+    "regles": "2",
+    "players": "4-12",
+    "duration": "30 min",
+    "complexity": "Facile",
+    "price_range": "20-30 €",
+    "playlists": [
+      "apero",
+      "tablee"
+    ],
+    "similar_to": [
+      "codenames",
+      "skyjo",
+      "uno"
+    ],
+    "vibe": "Faites deviner des célébrités en parlant, puis en un mot, puis en mimant.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "aventuriers-du-rail",
+    "title": "Les Aventuriers du Rail",
+    "emoji": "🚂",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2-5",
+    "duration": "30-60 min",
+    "complexity": "Familial",
+    "price_range": "35-45 €",
+    "playlists": [
+      "famille",
+      "strategie",
+      "pluie"
+    ],
+    "similar_to": [
+      "splendor",
+      "carcassonne",
+      "cascadia"
+    ],
+    "vibe": "Reliez les villes avec vos wagons avant que la voie soit prise.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "catan",
+    "title": "Catan",
+    "emoji": "🐑",
+    "age": 10,
+    "ambiance": "animee",
+    "regles": "long",
+    "players": "3-4",
+    "duration": "75 min",
+    "complexity": "Familial",
+    "price_range": "35-45 €",
+    "playlists": [
+      "strategie",
+      "pluie"
+    ],
+    "similar_to": [
+      "wingspan",
+      "splendor",
+      "aventuriers-du-rail"
+    ],
+    "vibe": "Échangez des ressources et développez vos colonies sur l’île.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "carcassonne",
+    "title": "Carcassonne",
+    "emoji": "🏰",
+    "age": 7,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2-5",
+    "duration": "35 min",
+    "complexity": "Familial",
+    "price_range": "25-35 €",
+    "playlists": [
+      "famille",
+      "strategie",
+      "pluie",
+      "amoureux"
+    ],
+    "similar_to": [
+      "splendor",
+      "aventuriers-du-rail",
+      "cascadia"
+    ],
+    "vibe": "Posez des tuiles pour bâtir cités, routes et prairies.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "dixit",
+    "title": "Dixit",
+    "emoji": "🎨",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "2",
+    "players": "3-8",
+    "duration": "30 min",
+    "complexity": "Accessible",
+    "price_range": "25-35 €",
+    "playlists": [
+      "famille",
+      "cocooning",
+      "tablee"
+    ],
+    "similar_to": [
+      "cascadia",
+      "harmonies",
+      "codenames"
+    ],
+    "vibe": "Devinez la carte illustrée cachée derrière un indice poétique.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "just-one",
+    "title": "Just One",
+    "emoji": "✏️",
+    "age": 8,
+    "ambiance": "animee",
+    "regles": "2",
+    "players": "3-7",
+    "duration": "20 min",
+    "complexity": "Facile",
+    "price_range": "20-25 €",
+    "playlists": [
+      "coop",
+      "apero",
+      "famille",
+      "enquete"
+    ],
+    "similar_to": [
+      "codenames",
+      "love-letter",
+      "skyjo"
+    ],
+    "vibe": "Trouvez le mot mystère grâce à des indices uniques.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "the-mind",
+    "title": "The Mind",
+    "emoji": "🧘",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "2",
+    "players": "2-4",
+    "duration": "20 min",
+    "complexity": "Facile",
+    "price_range": "10-15 €",
+    "playlists": [
+      "coop",
+      "midi",
+      "voyage",
+      "amoureux"
+    ],
+    "similar_to": [
+      "sky-team",
+      "trio",
+      "love-letter"
+    ],
+    "vibe": "Posez vos cartes dans l’ordre, ensemble et sans parler.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "skull",
+    "title": "Skull",
+    "emoji": "💀",
+    "age": 10,
+    "ambiance": "animee",
+    "regles": "2",
+    "players": "3-6",
+    "duration": "30 min",
+    "complexity": "Facile",
+    "price_range": "15-20 €",
+    "playlists": [
+      "bluff",
+      "apero",
+      "voyage"
+    ],
+    "similar_to": [
+      "love-letter",
+      "trio",
+      "skyjo"
+    ],
+    "vibe": "Bluffez sur les fleurs et les crânes cachés.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "mysterium",
+    "title": "Mysterium",
+    "emoji": "🔮",
+    "age": 10,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2-7",
+    "duration": "45 min",
+    "complexity": "Accessible",
+    "price_range": "35-45 €",
+    "playlists": [
+      "enquete",
+      "coop",
+      "pluie"
+    ],
+    "similar_to": [
+      "just-one",
+      "cluedo",
+      "pandemic"
+    ],
+    "vibe": "Un fantôme guide les médiums avec des visions illustrées.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "cluedo",
+    "title": "Cluedo",
+    "emoji": "🕯️",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2-6",
+    "duration": "45 min",
+    "complexity": "Accessible",
+    "price_range": "20-30 €",
+    "playlists": [
+      "enquete",
+      "famille",
+      "pluie"
+    ],
+    "similar_to": [
+      "cascadia",
+      "codenames",
+      "splendor"
+    ],
+    "vibe": "Trouvez le coupable, l’arme et le lieu du crime.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "patchwork",
+    "title": "Patchwork",
+    "emoji": "🧵",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2",
+    "duration": "30 min",
+    "complexity": "Accessible",
+    "price_range": "25-30 €",
+    "playlists": [
+      "amoureux",
+      "cocooning"
+    ],
+    "similar_to": [
+      "sky-team",
+      "cascadia",
+      "harmonies"
+    ],
+    "vibe": "Assemblez à deux la plus belle couverture.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "pandemic",
+    "title": "Pandemic",
+    "emoji": "🧪",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "10",
+    "players": "2-4",
+    "duration": "45 min",
+    "complexity": "Familial",
+    "price_range": "35-45 €",
+    "playlists": [
+      "coop",
+      "strategie",
+      "pluie"
+    ],
+    "similar_to": [
+      "wingspan",
+      "splendor",
+      "aventuriers-du-rail"
+    ],
+    "vibe": "Unissez vos forces pour stopper les épidémies mondiales.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "kingdomino",
+    "title": "Kingdomino",
+    "emoji": "👑",
+    "age": 8,
+    "ambiance": "calme",
+    "regles": "2",
+    "players": "2-4",
+    "duration": "15 min",
+    "complexity": "Facile",
+    "price_range": "20-25 €",
+    "playlists": [
+      "famille",
+      "midi",
+      "soleil"
+    ],
+    "similar_to": [
+      "skyjo",
+      "dobble",
+      "trio"
+    ],
+    "vibe": "Agrandissez votre royaume avec des dominos de paysages.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "qwirkle",
+    "title": "Qwirkle",
+    "emoji": "🔶",
+    "age": 6,
+    "ambiance": "calme",
+    "regles": "2",
+    "players": "2-4",
+    "duration": "45 min",
+    "complexity": "Accessible",
+    "price_range": "25-35 €",
+    "playlists": [
+      "famille",
+      "strategie",
+      "soleil"
+    ],
+    "similar_to": [
+      "azul",
+      "codenames",
+      "splendor"
+    ],
+    "vibe": "Alignez formes et couleurs pour marquer un maximum de points.",
+    "affiliate_url": "https://www.philibertnet.com/"
+  },
+  {
+    "id": "jungle-speed",
+    "title": "Jungle Speed",
+    "emoji": "🌴",
+    "age": 7,
+    "ambiance": "survoltee",
+    "regles": "2",
+    "players": "2-10",
+    "duration": "15 min",
+    "complexity": "Facile",
+    "price_range": "15-20 €",
+    "playlists": [
+      "apero",
+      "tablee",
+      "soleil",
+      "voyage"
+    ],
+    "similar_to": [
+      "skyjo",
+      "uno",
+      "trio"
+    ],
+    "vibe": "Attrapez le totem avant votre adversaire.",
     "affiliate_url": "https://www.philibertnet.com/"
   }
 ]

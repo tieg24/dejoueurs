@@ -22,7 +22,24 @@ const formules = {
   'Règles en visio': [
     'Toute personne qui veut jouer sans lire la notice.', 'L’explication des règles d’un jeu (10 € par jeu).', 'À distance, en visio.',
     'Sur rendez-vous.', 'Lancer la partie plus vite et éviter les erreurs.',
-    'Vous avez reçu Wingspan : on installe et on joue le premier tour ensemble.']
+    'Vous avez reçu Wingspan : on installe et on joue le premier tour ensemble.'],
+  'La Pause jeu': [
+    'Les collaborateurs qui veulent souffler à midi.', '1h30 de jeux courts, avec règles expliquées.', 'Dans vos locaux.',
+    'Sur le temps de midi, à la date convenue.', 'Faire une vraie coupure et discuter entre services.',
+    'Une table de Skyjo, une de Just One et une de The Mind, en accès libre.'],
+  'Team building': [
+    'Des équipes de 12 à 20 personnes.', 'Un tournoi de 2h30 par équipes.', 'Dans vos locaux ou le lieu de votre choix.',
+    'En journée ou en soirée, sur réservation.', 'Renforcer la coopération et la communication.',
+    'Un défi Just One, une manche de Codenames et une finale sur Pandemic en équipes.'],
+  'Afterwork': [
+    'Les équipes qui veulent prolonger la journée, sur devis selon l’effectif.', 'Des jeux d’ambiance avec un animateur.',
+    'Dans vos locaux ou un lieu à convenir.', 'Après le travail, sur réservation.',
+    'Créer du lien dans un cadre détendu.',
+    'Time’s Up !, Codenames et Les Loups-Garous selon la taille du groupe.'],
+  'Ludothèque au bureau': [
+    'Toute l’entreprise, en libre accès.', '8 jeux renouvelés chaque trimestre.', 'Dans votre salle de pause.',
+    'Toute l’année, avec un échange par trimestre.', 'Proposer une pause sans écran, à la demande.',
+    'Un premier lot avec Dobble, Uno, Azul, Skyjo, The Mind, Kingdomino, Just One et Skull.']
 };
 
 document.body.insertAdjacentHTML('beforeend', `

@@ -4,24 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Déjoueurs — Guildes, Playlists & Soirées Jeux</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>.offer-badge + .offer-top { margin-top: 1.4rem; }</style>
 </head>
 <body>
   <header class="navbar">
     <div class="nav-left">
-      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
       <a href="index.html" class="logo">🎲 Déjoueurs</a>
     </div>
-
     <div class="search-wrapper">
       <input type="text" id="searchInput" placeholder="Rechercher un jeu ou une quête..." autocomplete="off" />
     </div>
-
     <nav class="nav-links" id="navLinks">
       <a href="catalogue.html" class="nav-link">Catalogue</a>
       <a href="chez-vous.html" class="nav-link">Chez vous</a>
@@ -29,7 +24,6 @@
       <a href="recrutement.html" class="nav-link">On recrute</a>
     </nav>
   </header>
-
   <div class="menu-overlay" id="menuOverlay"></div>
 
   <main class="container">
@@ -39,108 +33,69 @@
         <h1>Entrez dans la Guilde<br />des Soirées Jeux.</h1>
         <p>Louez, découvrez et faites-vous expliquer les règles du jeu</p>
         <div class="hero-actions">
-          <a href="services.html" class="btn-primary">📜 Réserver une soirée / Louer</a>
+          <a href="chez-vous.html" class="btn-primary">📜 Réserver une soirée / Louer</a>
           <a href="catalogue.html" class="btn-secondary">Explorer le catalogue</a>
         </div>
       </div>
-
       <div class="hero-right">
-        <div class="hero-note">
-          <strong>☕ Ambiances clé en main</strong>
-          Des sélections pensées comme des playlists pour trouver le bon jeu en 1 minute.
-        </div>
-        <div class="hero-note">
-          <strong>🛡️ Prêt simple contre caution</strong>
-          Emportez 3 jeux le week-end avec un mémo des règles en 1 page.
-        </div>
-        <div class="hero-note">
-          <strong>🎲 Zéro lecture de règles</strong>
-          Un animateur se déplace pour lancer et guider vos parties entre amis.
-        </div>
+        <div class="hero-note"><strong>☕ Ambiances clé en main</strong>Des sélections pensées comme des playlists pour trouver le bon jeu en 1 minute.</div>
+        <div class="hero-note"><strong>🛡️ Prêt simple contre caution</strong>Emportez 3 jeux avec un mémo des règles en 1 page.</div>
+        <div class="hero-note"><strong>🎲 Zéro lecture de règles</strong>Un animateur se déplace pour lancer et guider vos parties entre amis.</div>
       </div>
     </section>
 
-    <!-- Catégories de jeux -->
     <section class="section" id="playlists">
-      <div class="section-header">
-        <h2>Catégories de jeux</h2>
-        <span class="swipe-hint">Glisser ↔</span>
+      <div class="section-header"><h2>Catégories de jeux</h2><span class="swipe-hint">Glisser ↔</span></div>
+      <div class="playlist-grid">
+        <article class="playlist-card" data-filter="cocooning"><div class="card-icon">☕</div><h3>Dimanche cocooning</h3><p>Au calme, sous le plaid</p></article>
+        <article class="playlist-card" data-filter="apero"><div class="card-icon">🍻</div><h3>Apéro entre amis</h3><p>Fous rires garantis</p></article>
+        <article class="playlist-card" data-filter="famille"><div class="card-icon">🏡</div><h3>Repas de famille</h3><p>Petits et grands réunis</p></article>
+        <article class="playlist-card" data-filter="midi"><div class="card-icon">⏱️</div><h3>Pause de midi</h3><p>Une partie rapide</p></article>
+        <article class="playlist-card" data-filter="voyage"><div class="card-icon">🎒</div><h3>Voyage</h3><p>Petites boîtes à emporter</p></article>
+        <article class="playlist-card" data-filter="enquete"><div class="card-icon">🔍</div><h3>Mène l’enquête</h3><p>Indices et déduction</p></article>
+        <article class="playlist-card" data-filter="strategie"><div class="card-icon">🧠</div><h3>Stratégie</h3><p>Un coup d’avance</p></article>
+        <article class="playlist-card" data-filter="bluff"><div class="card-icon">🎭</div><h3>Bluff</h3><p>Qui ment ?</p></article>
+        <article class="playlist-card" data-filter="amoureux"><div class="card-icon">💞</div><h3>Soirée en amoureux</h3><p>Rien que vous deux</p></article>
+        <article class="playlist-card" data-filter="coop"><div class="card-icon">🤝</div><h3>Coop’</h3><p>Gagner ensemble</p></article>
+        <article class="playlist-card" data-filter="pluie"><div class="card-icon">🌧️</div><h3>Jour de pluie</h3><p>On a tout l’après-midi</p></article>
+        <article class="playlist-card" data-filter="soleil"><div class="card-icon">☀️</div><h3>Jour de soleil</h3><p>En terrasse ou au parc</p></article>
+        <article class="playlist-card" data-filter="tablee"><div class="card-icon">🎉</div><h3>Grande tablée</h3><p>Plus on est de fous…</p></article>
       </div>
-        <div class="playlist-grid">
-  <article class="playlist-card" data-filter="cocooning"><div class="card-icon">☕</div><h3>Dimanche cocooning</h3><p>Au calme, sous le plaid</p></article>
-  <article class="playlist-card" data-filter="apero"><div class="card-icon">🍻</div><h3>Apéro entre amis</h3><p>Fous rires garantis</p></article>
-  <article class="playlist-card" data-filter="famille"><div class="card-icon">🏡</div><h3>Repas de famille</h3><p>Petits et grands réunis</p></article>
-  <article class="playlist-card" data-filter="midi"><div class="card-icon">⏱️</div><h3>Pause de midi</h3><p>Une partie rapide</p></article>
-  <article class="playlist-card" data-filter="voyage"><div class="card-icon">🎒</div><h3>Voyage</h3><p>Petites boîtes à emporter</p></article>
-  <article class="playlist-card" data-filter="enquete"><div class="card-icon">🔍</div><h3>Mène l’enquête</h3><p>Indices et déduction</p></article>
-  <article class="playlist-card" data-filter="strategie"><div class="card-icon">🧠</div><h3>Stratégie</h3><p>Un coup d’avance</p></article>
-  <article class="playlist-card" data-filter="bluff"><div class="card-icon">🎭</div><h3>Bluff</h3><p>Qui ment ?</p></article>
-  <article class="playlist-card" data-filter="amoureux"><div class="card-icon">💞</div><h3>Soirée en amoureux</h3><p>Rien que vous deux</p></article>
-  <article class="playlist-card" data-filter="coop"><div class="card-icon">🤝</div><h3>Coop’</h3><p>Gagner ensemble</p></article>
-  <article class="playlist-card" data-filter="pluie"><div class="card-icon">🌧️</div><h3>Jour de pluie</h3><p>On a tout l’après-midi</p></article>
-  <article class="playlist-card" data-filter="soleil"><div class="card-icon">☀️</div><h3>Jour de soleil</h3><p>En terrasse ou au parc</p></article>
-  <article class="playlist-card" data-filter="tablee"><div class="card-icon">🎉</div><h3>Grande tablée</h3><p>Plus on est de fous…</p></article>
-</div>
+    </section>
 
-    <!-- Animations & Prêts de Jeux -->
     <section class="section">
       <div class="section-header">
-        <h2>Animations & Prêts de Jeux</h2>
-        <span class="swipe-hint">Glisser ↔</span>
-        <a href="services.html" class="section-sub" style="color: var(--forest); font-weight: 600;">Voir tous les détails →</a>
+        <h2>Animation chez vous</h2><span class="swipe-hint">Glisser ↔</span>
+        <a href="chez-vous.html" class="section-sub" style="color: var(--forest); font-weight: 600;">Voir toutes les formules →</a>
       </div>
       <div class="services-grid">
-        <article class="offer-card">
-          <div class="offer-top">
-            <div class="card-icon">🛡️</div>
-            <div>
-              <h3>Prêt contre Caution</h3>
-              <span class="offer-price">Dès 15 € / week-end</span>
-            </div>
-          </div>
-          <p>3 jeux au choix dans le catalogue, fiche mémo des règles incluse, caution non encaissée.</p>
-          <a href="services.html#location" class="btn-secondary">Louer un pack</a>
-        </article>
-
-        <article class="offer-card featured">
-          <span class="offer-badge">Populaire</span>
-          <div class="offer-top">
-            <div class="card-icon">👑</div>
-            <div>
-              <h3>Animation à Domicile</h3>
-              <span class="offer-price">Dès 60 € / soirée</span>
-            </div>
-          </div>
-          <p>Maître du jeu chez vous, installation, explication des règles et animation (2h30).</p>
-          <a href="services.html#animation" class="btn-primary">Réserver une soirée</a>
-        </article>
-
-        <article class="offer-card">
-          <div class="offer-top">
-            <div class="card-icon">🏰</div>
-            <div>
-              <h3>Événements & Entreprises</h3>
-              <span class="offer-price">Sur devis</span>
-            </div>
-          </div>
-          <p>Team building, anniversaires, EVJF/EVG et soirées sur mesure pour 10 joueurs et plus.</p>
-          <a href="services.html#location" class="btn-secondary">Demander un devis</a>
-        </article>
+        <a href="chez-vous.html#offres" class="offer-card featured"><span class="offer-badge">Populaire</span><div class="offer-top"><div class="card-icon">👑</div><div><h3>Anniversaire adulte</h3><span class="offer-price">Dès 180 € / soirée</span></div></div><p>2h30 de jeux d’ambiance, pour 6 à 12 joueurs.</p><span class="btn-primary">En savoir plus</span></a>
+        <a href="chez-vous.html#offres" class="offer-card featured"><span class="offer-badge">Coup de cœur</span><div class="offer-top"><div class="card-icon">💻</div><div><h3>Règles en visio</h3><span class="offer-price">10 € / jeu</span></div></div><p>Les règles expliquées à distance, sans lire la notice.</p><span class="btn-primary">En savoir plus</span></a>
+        <a href="chez-vous.html#offres" class="offer-card"><div class="offer-top"><div class="card-icon">🍻</div><div><h3>Soirée entre amis</h3><span class="offer-price">Dès 120 € / soirée</span></div></div><p>2h30 de parties animées, pour 4 à 8 joueurs.</p><span class="btn-secondary">En savoir plus</span></a>
       </div>
     </section>
 
-    <!-- Sélection du moment -->
     <section class="section">
       <div class="section-header">
-        <h2 id="catalogueTitle">Sélection du moment</h2>
-        <span class="swipe-hint">Glisser ↔</span>
+        <h2>Animation au bureau</h2><span class="swipe-hint">Glisser ↔</span>
+        <a href="au-bureau.html" class="section-sub" style="color: var(--forest); font-weight: 600;">Voir toutes les formules →</a>
+      </div>
+      <div class="services-grid">
+        <a href="au-bureau.html#offres" class="offer-card featured"><span class="offer-badge">Coup de cœur</span><div class="offer-top"><div class="card-icon">⏱️</div><div><h3>La Pause jeu</h3><span class="offer-price">250 € HT</span></div></div><p>1h30 de jeux sur le temps de midi.</p><span class="btn-primary">En savoir plus</span></a>
+        <a href="au-bureau.html#offres" class="offer-card featured"><span class="offer-badge">Populaire</span><div class="offer-top"><div class="card-icon">📚</div><div><h3>Ludothèque au bureau</h3><span class="offer-price">60 € HT / mois</span></div></div><p>8 jeux en libre accès, renouvelés chaque trimestre.</p><span class="btn-primary">En savoir plus</span></a>
+        <a href="au-bureau.html#offres" class="offer-card"><div class="offer-top"><div class="card-icon">🏆</div><div><h3>Team building</h3><span class="offer-price">De 450 à 600 € HT</span></div></div><p>Un tournoi de 2h30 par équipes, de 12 à 20 personnes.</p><span class="btn-secondary">En savoir plus</span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 id="catalogueTitle">Sélection du moment</h2><span class="swipe-hint">Glisser ↔</span>
         <span class="section-sub" id="gamesCount">0 jeu</span>
       </div>
       <div class="games-grid mobile-slider" id="gamesGrid"></div>
     </section>
   </main>
 
-  <!-- Modale Fiche Produit -->
   <div class="product-modal" id="productModal" aria-hidden="true">
     <div class="product-backdrop" id="productBackdrop"></div>
     <div class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -148,32 +103,21 @@
       <div class="product-hero">
         <div class="product-cover" id="modalCover">🎲</div>
         <div class="product-info">
-          <span class="product-tag" id="modalCategory">Playlist</span>
-          <h2 id="modalTitle">Titre du jeu</h2>
-          <p class="product-vibe" id="modalVibe">Description...</p>
-          <div class="product-meta">
-            <span id="modalPlayers">👥 2 joueurs</span>
-            <span id="modalDuration">⏱ 15 min</span>
-            <span id="modalComplexity">⚡ Accessible</span>
-            <span id="modalPrice">💶 20-30 €</span>
-          </div>
+          <span class="product-tag" id="modalCategory"></span>
+          <h2 id="modalTitle"></h2>
+          <p class="product-vibe" id="modalVibe"></p>
+          <div class="product-meta"><span id="modalPlayers"></span><span id="modalDuration"></span><span id="modalComplexity"></span><span id="modalPrice"></span></div>
           <div class="product-actions">
-            <a href="services.html" class="btn-primary">📜 Emprunter ce jeu</a>
+            <a href="chez-vous.html#devis" class="btn-primary">📜 Emprunter ce jeu</a>
             <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalBuyBtn">Voir sur Philibert</a>
           </div>
         </div>
       </div>
-      <div class="product-similar">
-        <h3>Dans la même vibe</h3>
-        <div class="similar-grid" id="similarGrid"></div>
-      </div>
+      <div class="product-similar"><h3>Dans la même vibe</h3><div class="similar-grid" id="similarGrid"></div></div>
     </div>
   </div>
 
-  <footer class="footer">
-    <p>© 2026 Déjoueurs — Animations & Prêts de jeux de société.</p>
-  </footer>
-
+  <footer class="footer"><p>© 2026 Déjoueurs — Animations & Prêts de jeux de société.</p></footer>
   <script src="app.js"></script>
 </body>
 </html>

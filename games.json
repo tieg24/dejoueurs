@@ -2,7 +2,7 @@
   {
     "id": "sky-team",
     "title": "Sky Team",
-    "image": "image/skyteam2.jpeg",
+    "image": "image/skyteam.jpg",
     "emoji": "✈️",
     "players": "2",
     "duration": "15 min",
@@ -51,6 +51,7 @@
   {
     "id": "harmonies",
     "title": "Harmonies",
+    "image": "image/harmonie.jpg",
     "video": "video/video catan.mp4",
     "emoji": "🦊",
     "players": "1-4",

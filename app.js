@@ -49,6 +49,14 @@ async function loadGames() {
     const res = await fetch('games.json');
     allGames = await res.json();
 allGames.forEach(g => { g.image = g.image || `image/${g.id}.jpg`; });
+    // Accueil : n'afficher que les 5 catégories les plus fournies
+const count = card => allGames.filter(g => g.playlists.includes(card.dataset.filter)).length;
+[...document.querySelectorAll('.playlist-card')]
+  .sort((a, b) => count(b) - count(a))
+  .forEach((card, i) => {
+    card.parentNode.appendChild(card);   // classe de la plus fournie à la moins fournie
+    if (i >= 5) card.style.display = 'none';
+  });
     renderGames();
   } catch (err) {
     gamesGrid.innerHTML = `<p style="color:#b8a68e;">Impossible de charger games.json. Vérifie que le fichier est bien sur GitHub Pages.</p>`;

@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "5-jeux-a-2-soiree-calme",
+    "title": "5 jeux à 2 pour une soirée calme",
+    "category": "playlists",
+    "categoryLabel": "Playlists & Sélections",
+    "date": "2026-12-20",
+    "dateLabel": "20 déc. 2026",
+    "readTime": "4 min",
+    "author": "L’équipe Déjoueurs",
+    "image": "image/skyteam.jpg",
+    "alt": "Boîte du jeu Sky Team mise en scène sur une table en bois",
+    "excerpt": "Une sélection courte pour jouer à deux sans prise de tête, sous le plaid.",
+    "paragraphs": [
+      "Premier paragraphe complet : présentez le contexte de la soirée et le rythme des parties.",
+      "Deuxième paragraphe : détaillez les sensations de jeu, la tension ou la douceur du matériel.",
+      "Conclusion : indiquez quel jeu emprunter en priorité selon l’humeur du moment."
+    ],
+    "ctaHref": "catalogue.html",
+    "ctaLabel": "Voir les jeux dans le catalogue"
+  },
+  {
+    "slug": "expliquer-un-jeu-en-2-minutes",
+    "title": "Expliquer un jeu en 2 minutes",
+    "category": "regles",
+    "categoryLabel": "Règles & Astuces",
+    "date": "2026-12-12",
+    "dateLabel": "12 déc. 2026",
+    "readTime": "3 min",
+    "author": "L’équipe Déjoueurs",
+    "image": "image/harmonies.jpg",
+    "alt": "Boîte du jeu Harmonies mise en scène sur une table en bois",
+    "excerpt": "Notre trame d’animateur pour lancer une partie sans lire le livret pendant 20 minutes.",
+    "paragraphs": [
+      "Commencez toujours par l’objectif final en une phrase simple.",
+      "Enchaînez sur ce qu’on fait à son tour, puis sur la condition de fin de manche."
+    ],
+    "ctaHref": "chez-vous.html",
+    "ctaLabel": "Découvrir l’animation chez vous"
+  }
+]

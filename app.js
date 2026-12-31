@@ -48,6 +48,7 @@ async function loadGames() {
   try {
     const res = await fetch('games.json');
     allGames = await res.json();
+allGames.forEach(g => { g.image = g.image || `image/${g.id}.jpg`; });
     renderGames();
   } catch (err) {
     gamesGrid.innerHTML = `<p style="color:#b8a68e;">Impossible de charger games.json. Vérifie que le fichier est bien sur GitHub Pages.</p>`;

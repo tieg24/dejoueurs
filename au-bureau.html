@@ -92,24 +92,10 @@
     </section>
 
     <section class="section box" id="devis">
-      <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
-        <h2>Demander un devis</h2>
-        <input type="hidden" name="profil" value="Entreprise" />
-        <label>Entreprise <input type="text" name="entreprise" required /></label>
-        <label>Formule
-          <select name="formule" id="formule">
-            <option>La Pause jeu</option><option selected>Team building</option><option>Afterwork</option><option>Ludothèque au bureau</option>
-          </select>
-        </label>
-        <label>Date souhaitée <input type="date" name="date" required /></label>
-        <label>Nombre de participants <input type="number" name="participants" min="1" required /></label>
-        <label>Commune <input type="text" name="commune" required /></label>
-        <label>E-mail <input type="email" name="email" required /></label>
-        <label>Message <textarea name="message" rows="4"></textarea></label>
-        <p style="font-size:.8rem">Vos informations servent uniquement à répondre à votre demande. Elles sont transmises via Formspree.</p>
-        <button type="submit" class="btn-primary">Envoyer ma demande</button>
-      </form>
-    </section>
+  <h2>Demander un devis</h2>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScwslWdhCO0JMFazC3irBUGVz7V3L8rZiA6ff-Z5TYgNlt0Dg/viewform?embedded=true" title="Demander un devis"
+    style="width:100%; height:900px; border:0;" loading="lazy">Chargement…</iframe>
+</section>
 
     <section class="section info-banner" id="recrutement">
       <h3>Envie d’animer avec nous ?</h3>
@@ -123,12 +109,5 @@
   <footer class="footer"><p>© 2026 Déjoueurs</p></footer>
 
   <script src="app.js"></script>
-  <script>
-    document.querySelectorAll('[data-formule]').forEach(b =>
-      b.addEventListener('click', () => {
-        document.getElementById('formule').value = b.dataset.formule;
-      })
-    );
-  </script>
 </body>
 </html>

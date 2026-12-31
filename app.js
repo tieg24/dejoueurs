@@ -16,16 +16,19 @@ const modalClose = document.getElementById('modalClose');
 // Clés alignées exactement avec les data-filter de ton index.html
 const playlistLabels = {
   all: 'Catalogue complet',
-  cooconing: 'Cocooning',
-  duo: 'Duo',
-  apero: 'Apéro',
+  cocooning: 'Dimanche cocooning',
+  apero: 'Apéro entre amis',
+  famille: 'Repas de famille',
+  midi: 'Pause de midi',
   voyage: 'Voyage',
-  'si-tu-as-aime': 'Si tu as aimé...',
-  enquete: 'Enquêtes',
-  strategie: 'Stratégies',
-  cooperation: 'Coopération',
-  famille: 'En Famille',
-  bluff: 'Bluff'
+  enquete: 'Mène l’enquête',
+  strategie: 'Stratégie',
+  bluff: 'Bluff',
+  amoureux: 'Soirée en amoureux',
+  coop: 'Coop’',
+  pluie: 'Jour de pluie',
+  soleil: 'Jour de soleil',
+  tablee: 'Grande tablée'
 };
 
 // Menu burger mobile

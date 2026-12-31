@@ -59,13 +59,19 @@ const modal = document.getElementById('formuleModal');
 const titres = ['👥 Qui ?', '🎲 Quoi ?', '📍 Où ?', '🗓️ Quand ?', '✨ Pourquoi ?', '💡 Exemple'];
 let choix = '';
 
-document.querySelectorAll('a[data-formule]').forEach(bouton => {
-  bouton.addEventListener('click', e => {
+document.querySelectorAll('.offer-card').forEach(carte => {
+  const bouton = carte.querySelector('a[data-formule]');
+  if (!bouton) return;
+
+  bouton.textContent = 'En savoir plus';
+  carte.style.cursor = 'pointer';
+
+  carte.addEventListener('click', e => {
     e.preventDefault();
     choix = bouton.dataset.formule;
     document.getElementById('formuleTitre').textContent = choix;
     document.getElementById('formulePrix').textContent =
-      bouton.closest('.offer-card').querySelector('.offer-price').textContent;
+      carte.querySelector('.offer-price').textContent;
     document.getElementById('formuleTexte').innerHTML = formules[choix]
       .map((texte, i) => `<p style="margin-bottom:.6rem"><strong>${titres[i]}</strong><br>${texte}</p>`).join('');
     modal.classList.add('open');

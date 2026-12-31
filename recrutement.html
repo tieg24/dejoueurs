@@ -52,26 +52,20 @@
     </section>
 
     <section class="box" id="candidature">
-      <form class="form" action="https://formspree.io/f/VOTRE_ID" method="POST">
-        <h2>Ma candidature</h2>
-        <input type="hidden" name="_subject" value="Candidature animateur" />
-        <label>Prénom et nom <input type="text" name="nom" required /></label>
-        <label>E-mail <input type="email" name="email" required /></label>
-        <label>Téléphone <input type="tel" name="telephone" /></label>
-        <label>Commune <input type="text" name="commune" required /></label>
-        <label>Je souhaite animer
-          <select name="public">
-            <option>Chez des particuliers</option><option>En entreprise</option><option selected>Les deux</option>
-          </select>
-        </label>
-        <label>Disponibilités <input type="text" name="disponibilites" placeholder="Soirs, week-ends, midis..." required /></label>
-        <label>Moyen de transport <input type="text" name="transport" /></label>
-        <label>Vos 3 jeux préférés <input type="text" name="jeux" required /></label>
-        <label>Votre expérience et vos motivations <textarea name="message" rows="5" required></textarea></label>
-        <p style="font-size:.8rem">Vos informations servent uniquement à étudier votre candidature. Elles sont transmises via Formspree.</p>
-        <button type="submit" class="btn-primary">Envoyer ma candidature</button>
-      </form>
-    </section>
+  <form class="form" action="https://docs.google.com/forms/d/e/1FAIpQLScVwgRimqFx9TSDsavPSWHmNQbpNTbr5vI07Rwea2DP0gNVxQ/formResponse" method="POST" target="envoi" onsubmit="window.envoye = true">
+    <h2>Ma candidature</h2>
+    <label>Prénom et nom <input type="text" name="entry.1953103451" /></label>
+    <label>E-mail * <input type="email" name="entry.161719858" required /></label>
+    <label>Téléphone <input type="text" name="entry.787138595" /></label>
+    <label>Je souhaite animer <select name="entry.958461206"><option>Les deux</option><option>Chez des particuliers</option><option>En entreprise</option></select></label>
+    <label>Disponibilités <input type="text" name="entry.1207613733" /></label>
+    <label>Mes expériences (en option) <textarea name="entry.2136437197" rows="4"></textarea></label>
+    <p style="font-size:.8rem">* Obligatoire. Vos informations servent uniquement à étudier votre candidature. Elles sont transmises via Google Forms.</p>
+    <button type="submit" class="btn-primary">Envoyer ma candidature</button>
+    <p id="merci" hidden><strong>Merci, votre candidature est envoyée.</strong></p>
+  </form>
+  <iframe name="envoi" hidden onload="if (window.envoye) { document.querySelector('#candidature form').reset(); document.getElementById('merci').hidden = false; window.envoye = false; }"></iframe>
+</section>
   </main>
 
   <footer class="footer"><p>© 2026 Déjoueurs</p></footer>

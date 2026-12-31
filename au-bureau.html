@@ -92,9 +92,19 @@
     </section>
 
     <section class="section box" id="devis">
-  <h2>Demander un devis</h2>
-  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScwslWdhCO0JMFazC3irBUGVz7V3L8rZiA6ff-Z5TYgNlt0Dg/viewform?embedded=true" title="Demander un devis"
-    style="width:100%; height:900px; border:0;" loading="lazy">Chargement…</iframe>
+  <form class="form" action="https://docs.google.com/forms/d/e/1FAIpQLScwslWdhCO0JMFazC3irBUGVz7V3L8rZiA6ff-Z5TYgNlt0Dg/formResponse" method="POST" target="envoi" onsubmit="window.envoye = true">
+    <h2>Demander un devis</h2>
+    <label>Entreprise <input type="text" name="entry.151876246" /></label>
+    <label>Formule <select name="entry.1883345579" id="formule"><option>La Pause jeu</option><option>Team building</option><option>Afterwork</option><option>Ludothèque au bureau</option></select></label>
+    <label>Nombre de participants <input type="text" name="entry.1352072285" /></label>
+    <label>Commune <input type="text" name="entry.804007347" /></label>
+    <label>E-mail * <input type="email" name="entry.718300235" required /></label>
+    <label>Message (en option) <textarea name="entry.804623080" rows="4"></textarea></label>
+    <p style="font-size:.8rem">* Obligatoire. Vos informations servent uniquement à répondre à votre demande. Elles sont transmises via Google Forms.</p>
+    <button type="submit" class="btn-primary">Envoyer ma demande</button>
+    <p id="merci" hidden><strong>Merci, votre demande est envoyée.</strong></p>
+  </form>
+  <iframe name="envoi" hidden onload="if (window.envoye) { document.querySelector('#devis form').reset(); document.getElementById('merci').hidden = false; window.envoye = false; }"></iframe>
 </section>
 
     <section class="section info-banner" id="recrutement">

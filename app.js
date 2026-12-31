@@ -54,6 +54,36 @@ async function loadGames() {
   }
 }
 
+const filterIds = ['joueurs', 'duree', 'difficulte', 'age', 'budget', 'ambiance', 'regles'];
+const val = id => document.getElementById('f-' + id)?.value || '';
+
+function matchesFilters(game) {
+  const players = game.players.match(/\d+/g).map(Number);
+  const min = players[0];
+  const max = game.players.includes('+') ? 99 : players[players.length - 1];
+  const time = Math.max(...game.duration.match(/\d+/g).map(Number));
+  const prices = game.price_range.match(/\d+/g).map(Number);
+  const price = (prices[0] + prices[prices.length - 1]) / 2;
+
+  const j = Number(val('joueurs'));
+  if (j && (j === 5 ? max < 5 : j < min || j > max)) return false;
+
+  const d = val('duree');
+  if (d && d !== (time <= 20 ? 'court' : time <= 45 ? 'moyen' : 'long')) return false;
+
+  const levels = { Facile: 'facile', Accessible: 'inter', Familial: 'inter', 'Initié': 'initie' };
+  if (val('difficulte') && val('difficulte') !== levels[game.complexity]) return false;
+
+  if (val('age') && !(game.age <= Number(val('age')))) return false;
+
+  const b = val('budget');
+  if (b && b !== (price < 20 ? 'petit' : price <= 35 ? 'moyen' : 'grand')) return false;
+
+  if (val('ambiance') && val('ambiance') !== game.ambiance) return false;
+  if (val('regles') && val('regles') !== game.regles) return false;
+  return true;
+}
+
 function renderGames() {
   if (!gamesGrid) return;
   const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
@@ -65,7 +95,7 @@ function renderGames() {
       game.title.toLowerCase().includes(query) ||
       game.vibe.toLowerCase().includes(query) ||
       game.playlists.some(p => p.toLowerCase().includes(query));
-    return matchesPlaylist && matchesSearch;
+    return matchesPlaylist && matchesSearch && matchesFilters(game);
   });
 
   if (catalogueTitle) catalogueTitle.textContent = playlistLabels[activeFilter] || 'Catalogue';
@@ -208,3 +238,12 @@ document.addEventListener('keydown', e => {
 const q = new URLSearchParams(location.search).get('q');
 if (q && searchInput) searchInput.value = q;
 loadGames();
+
+filterIds.forEach(id => {
+  document.getElementById('f-' + id)?.addEventListener('change', renderGames);
+});
+document.getElementById('resetFilters')?.addEventListener('click', () => {
+  filterIds.forEach(id => { document.getElementById('f-' + id).value = ''; });
+  if (searchInput) searchInput.value = '';
+  setFilter('all');
+});

@@ -6,7 +6,7 @@
     "players": "2",
     "duration": "15 min",
     "complexity": "Accessible",
-    "price_range": "20-30 €",
+    "price_range": "29,90 €",
     "playlists": [
       "amoureux",
       "coop"
@@ -29,7 +29,7 @@
     "players": "1-4",
     "duration": "30-45 min",
     "complexity": "Familial",
-    "price_range": "30-40 €",
+    "price_range": "39,90 €",
     "playlists": [
       "cocooning",
       "famille",
@@ -53,7 +53,7 @@
     "players": "1-4",
     "duration": "30 min",
     "complexity": "Familial",
-    "price_range": "30-35 €",
+    "price_range": "34,90 €",
     "playlists": [
       "cocooning",
       "famille"
@@ -76,7 +76,7 @@
     "players": "3-6",
     "duration": "15 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "14,90 €",
     "playlists": [
       "apero",
       "midi",
@@ -100,7 +100,7 @@
     "players": "2-4",
     "duration": "30-45 min",
     "complexity": "Familial",
-    "price_range": "35-45 €",
+    "price_range": "39,90 €",
     "playlists": [
       "famille",
       "strategie",
@@ -124,7 +124,7 @@
     "players": "4-8+",
     "duration": "15 min",
     "complexity": "Accessible",
-    "price_range": "15-25 €",
+    "price_range": "24,90 €",
     "playlists": [
       "apero",
       "famille",
@@ -149,7 +149,7 @@
     "players": "2",
     "duration": "30 min",
     "complexity": "Initié",
-    "price_range": "25-30 €",
+    "price_range": "24,90 €",
     "playlists": [
       "amoureux",
       "strategie"
@@ -171,7 +171,7 @@
     "players": "1-5",
     "duration": "45-70 min",
     "complexity": "Initié",
-    "price_range": "50-60 €",
+    "price_range": "59,90 €",
     "playlists": [
       "cocooning",
       "strategie",
@@ -194,7 +194,7 @@
     "players": "2-4",
     "duration": "30 min",
     "complexity": "Familial",
-    "price_range": "30-35 €",
+    "price_range": "29,90 €",
     "playlists": [
       "strategie",
       "famille",
@@ -217,7 +217,7 @@
     "players": "2-6",
     "duration": "20 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "12 €",
     "playlists": [
       "apero",
       "midi",
@@ -246,7 +246,7 @@
     "players": "2-8",
     "duration": "30 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "16,99 €",
     "playlists": [
       "apero",
       "famille",
@@ -273,7 +273,7 @@
     "players": "2-8",
     "duration": "15 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "16,99 €",
     "playlists": [
       "famille",
       "midi",
@@ -299,7 +299,7 @@
     "players": "2-10",
     "duration": "20 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "12,99 €",
     "playlists": [
       "apero",
       "famille",
@@ -325,7 +325,7 @@
     "players": "2-10",
     "duration": "30 min",
     "complexity": "Facile",
-    "price_range": "10-15 €",
+    "price_range": "18 €",
     "playlists": [
       "apero",
       "famille",
@@ -350,7 +350,7 @@
     "players": "8-18",
     "duration": "30 min",
     "complexity": "Accessible",
-    "price_range": "10-15 €",
+    "price_range": "11,90 €",
     "playlists": [
       "bluff",
       "enquete",

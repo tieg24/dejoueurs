@@ -9,8 +9,10 @@
   <style>
     .bloc { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
     .bloc h1, h2 { color: var(--forest); }
-    .page { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); grid-template-areas: "image cote" "contenu cote"; grid-template-rows: auto 1fr; gap: 1.5rem 2rem; align-items: start; }
-    .visuel { grid-area: image; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+    .page { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); grid-template-areas: "image cote" "contenu ."; gap: 1.5rem 2rem; }
+    .cadre { grid-area: image; position: relative; min-height: 420px; }
+    .visuel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
+    .visio { display: block; text-decoration: none; color: inherit; }
     .cote { grid-area: cote; }
     .cote > * + * { margin-top: 1rem; }
     .contenu { grid-area: contenu; }
@@ -23,7 +25,8 @@
     .ligne { display: flex; justify-content: space-between; padding: .7rem 0; border-bottom: 1px solid var(--border); text-decoration: none; }
     dl { display: grid; grid-template-columns: 1fr 2fr; gap: .7rem 1rem; }
     dt { font-weight: 700; }
-    @media (max-width: 800px) { .page { grid-template-columns: minmax(0, 1fr); grid-template-areas: "image" "cote" "contenu"; grid-template-rows: auto; } }
+    @media (max-width: 800px) { .page { grid-template-columns: minmax(0, 1fr); grid-template-areas: "image" "cote" "contenu"; }
+      .cadre { min-height: 0; aspect-ratio: 1 / 1; } }
   </style>
 </head>
 <body>
@@ -44,7 +47,7 @@
   <main class="container">
     <p style="margin-bottom:1rem"><a href="catalogue.html">← Retour au catalogue</a></p>
     <div class="page">
-      <img class="visuel" id="image" alt="" />
+      <div class="cadre"><img class="visuel" id="image" alt="" /></div>
       <aside class="bloc cote">
         <h1 id="titre">Chargement…</h1>
         <p id="note" style="font-weight:700" hidden></p>
@@ -52,11 +55,16 @@
         <div class="pastilles" id="infos"></div>
         <p><a href="chez-vous.html#devis" class="btn-primary">Emprunter ce jeu</a></p>
         <div><strong>Où l’acheter</strong><div id="offres"></div></div>
-        <div id="s-similaires" hidden><strong>Jeux similaires</strong><div id="similaires" style="display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.5rem"></div></div>
       </aside>
       <div class="contenu">
         <section><h2>Le jeu</h2><p id="description" style="white-space:pre-line"></p></section>
         <section class="bloc"><div class="onglets" id="onglets" role="tablist"></div><div id="panneau" role="tabpanel"></div></section>
+        <a class="offer-card featured visio" href="chez-vous.html#offres">
+          <div class="offer-top"><div class="card-icon">💻</div><div><h3>Règles en visio</h3><span class="offer-price">10 € / jeu</span></div></div>
+          <p>On vous explique les règles à distance, pour jouer sans lire la notice.</p>
+          <span class="btn-primary">En savoir plus</span>
+        </a>
+        <section class="bloc" id="s-similaires" hidden><h2>Jeux similaires</h2><div id="similaires" style="display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.8rem"></div></section>
       </div>
     </div>
   </main>

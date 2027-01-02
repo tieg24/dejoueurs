@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiche jeu — Déjoueurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .bloc { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.8rem; margin-bottom: 1.2rem; }
+    .fiche { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; }
+    .fiche img { width: 100%; border-radius: 12px; }
+    .bloc h1, .bloc h2 { color: var(--forest); }
+    .infos { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 1rem 0; font-weight: 600; }
+    .etoiles { color: #e8a317; font-size: 1.3rem; margin-bottom: .8rem; }
+    @media (max-width: 700px) { .fiche { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">🎲 Déjoueurs</a>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="chez-vous.html" class="nav-link">Chez vous</a>
+      <a href="au-bureau.html" class="nav-link">Au bureau</a>
+      <a href="recrutement.html" class="nav-link">On recrute</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="container">
+    <p style="margin-bottom:1rem"><a href="catalogue.html">← Retour au catalogue</a></p>
+    <section class="bloc fiche">
+      <div><img id="image" alt="" /></div>
+      <div>
+        <h1 id="titre">Chargement…</h1>
+        <div class="infos" id="infos"></div>
+        <div class="etoiles" id="etoiles" hidden></div>
+        <p id="resume"></p>
+        <p style="margin-top:1.2rem"><a href="chez-vous.html#devis" class="btn-primary">Emprunter ce jeu</a></p>
+      </div>
+    </section>
+    <section class="bloc">
+      <h2>Le jeu en détail</h2>
+      <p id="description" style="white-space:pre-line"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    (async () => {
+      const el = id => document.getElementById(id);
+      const jeux = await (await fetch('games.json')).json();
+      const j = jeux.find(g => g.id === new URLSearchParams(location.search).get('id'));
+      if (!j) { el('titre').textContent = 'Jeu introuvable'; return; }
+
+      document.title = j.title + ' — Déjoueurs';
+      el('titre').textContent = j.title;
+      el('image').src = j.image || `image/${j.id}.jpg`;
+      el('image').alt = j.title;
+      el('infos').innerHTML = [`🎂 Dès ${j.age} ans`, `⏱ ${j.duration}`, `👥 ${j.players} joueurs`, `⚡ ${j.complexity}`, `💶 ${j.price_range}`]
+        .map(t => `<span>${t}</span>`).join('');
+      if (j.note) {
+        el('etoiles').hidden = false;
+        el('etoiles').textContent = '★'.repeat(Math.round(j.note)) + '☆'.repeat(5 - Math.round(j.note)) + ` ${j.note}/5`;
+      }
+      el('resume').textContent = j.vibe;
+      el('description').textContent = j.description || 'Description détaillée à venir.';
+    })();
+  </script>
+</body>
+</html>

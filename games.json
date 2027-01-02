@@ -558,15 +558,15 @@
   },
   {
     "id": "skull-king",
-    "title": "Skull",
+    "title": "Skull King",
     "emoji": "💀",
-    "age": 10,
+    "age": 8,
     "ambiance": "animee",
     "regles": "2",
-    "players": "3-6",
+    "players": "2-8",
     "duration": "30 min",
     "complexity": "Facile",
-    "price_range": "15-20 €",
+    "price_range": "14,90 €",
     "playlists": [
       "bluff",
       "apero",
@@ -577,9 +577,9 @@
       "trio",
       "skyjo"
     ],
-    "vibe": "Bluffez sur les fleurs et les crânes cachés.",
+    "vibe": "Pariez sur vos plis, défiez les pirates !",
     "affiliate_url": "https://www.philibertnet.com/",
-    "description": "Chacun pose face cachée des fleurs ou un crâne. Un joueur annonce ensuite combien de fleurs il pense pouvoir révéler, et les autres surenchérissent.\nLe plus audacieux retourne les cartes : au premier crâne, c’est perdu. Deux défis réussis donnent la victoire."
+    "description": "À chaque manche, annoncez combien de plis vous pensez remporter, puis jouez vos cartes pour tenir votre pari. Pirates, sirènes et Skull King viennent bouleverser les règles. Anticipez, bluffez et prenez des risques pour marquer un maximum de points !"
   },
   {
     "id": "mysterium",

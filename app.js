@@ -119,19 +119,20 @@ function renderGames() {
     .map(
       game => `
       <article class="game-card" data-id="${game.id}">
-        <div class="game-icon">
-          ${game.image 
-            ? `<img src="${game.image}" alt="${game.title}" class="game-img" />` 
-            : (game.emoji || '🎲')}
-        </div>
-        <div class="game-title">${game.title}</div>
-        <p class="game-vibe">${game.vibe}</p>
-        <div class="game-meta">
-          <span>👥 ${game.players}</span>
-          <span>⏱ ${game.duration}</span>
-          <span>${game.price_range}</span>
-        </div>
-      </article>
+  <div class="game-icon">
+    ${game.image
+      ? `<img src="${game.image}" alt="${game.title}" class="game-img" />`
+      : (game.emoji || '🎲')}
+  </div>
+  <div class="game-meta">
+    <span>👥 ${game.players}</span>
+    <span>🎂 ${game.age}+</span>
+    <span>⏱ ${game.duration}</span>
+  </div>
+  <div class="game-title">${game.title}</div>
+  <p class="game-vibe">${game.vibe}</p>
+  <div class="game-price">${game.price_range}</div>
+</article>
     `
     )
     .join('');

@@ -40,13 +40,15 @@
         <div class="infos" id="infos"></div>
         <div class="etoiles" id="etoiles" hidden></div>
         <p id="resume"></p>
+        <p id="description" style="margin-top:.8rem; white-space:pre-line"></p>
         <p style="margin-top:1.2rem"><a href="chez-vous.html#devis" class="btn-primary">Emprunter ce jeu</a></p>
       </div>
     </section>
-    <section class="bloc">
-      <h2>Le jeu en détail</h2>
-      <p id="description" style="white-space:pre-line"></p>
-    </section>
+    <section class="bloc" id="s-jouer" hidden><h2 id="h-jouer"></h2><p id="jouer" style="white-space:pre-line"></p></section>
+    <section class="bloc"><h2 id="h-prix"></h2><div id="offres"></div></section>
+    <section class="bloc" id="s-avis" hidden><h2 id="h-avis"></h2><p id="avis" style="white-space:pre-line"></p></section>
+    <section class="bloc" id="s-similaires" hidden><h2 id="h-similaires"></h2><div id="similaires" style="display:flex; flex-wrap:wrap; gap:.6rem"></div></section>
+    <section class="bloc" id="s-faq" hidden><h2>Questions fréquentes</h2><div id="faq"></div></section>
   </main>
 
   <script src="app.js"></script>
@@ -57,18 +59,45 @@
       const j = jeux.find(g => g.id === new URLSearchParams(location.search).get('id'));
       if (!j) { el('titre').textContent = 'Jeu introuvable'; return; }
 
-      document.title = j.title + ' — Déjoueurs';
-      el('titre').textContent = j.title;
+      document.title = `${j.title} : présentation du jeu — Déjoueurs`;
+      el('titre').textContent = `${j.title} : présentation du jeu`;
       el('image').src = j.image || `image/${j.id}.jpg`;
       el('image').alt = j.title;
-      el('infos').innerHTML = [`🎂 Dès ${j.age} ans`, `⏱ ${j.duration}`, `👥 ${j.players} joueurs`, `⚡ ${j.complexity}`, `💶 ${j.price_range}`]
+      el('infos').innerHTML = [`🎂 Dès ${j.age} ans`, `⏱ ${j.duration}`, `👥 ${j.players} joueurs`, `⚡ ${j.complexity}`]
         .map(t => `<span>${t}</span>`).join('');
       if (j.note) {
         el('etoiles').hidden = false;
         el('etoiles').textContent = '★'.repeat(Math.round(j.note)) + '☆'.repeat(5 - Math.round(j.note)) + ` ${j.note}/5`;
       }
       el('resume').textContent = j.vibe;
-      el('description').textContent = j.description || 'Description détaillée à venir.';
+      el('description').textContent = j.description || '';
+
+      el('h-jouer').textContent = `Comment jouer à ${j.title} ?`;
+      el('h-prix').textContent = `Prix et où acheter ${j.title} ?`;
+      el('h-avis').textContent = `Notre avis sur ${j.title}`;
+      el('h-similaires').textContent = `Jeux similaires à ${j.title}`;
+
+      if (j.comment_jouer) { el('s-jouer').hidden = false; el('jouer').textContent = j.comment_jouer; }
+      if (j.avis) { el('s-avis').hidden = false; el('avis').textContent = j.avis; }
+
+      el('offres').innerHTML = j.offres?.length
+        ? [...j.offres].sort((a, b) => a.prix - b.prix).map(o => `
+            <div style="display:flex; align-items:center; gap:1rem; padding:.8rem 0; border-top:1px solid var(--border)">
+              <strong>${o.marchand}</strong>
+              <span style="margin-left:auto; color:var(--forest); font-weight:700">${o.prix.toFixed(2).replace('.', ',')} €</span>
+              <a class="btn-secondary" href="${o.url}" target="_blank" rel="noopener sponsored">Voir l’offre →</a>
+            </div>`).join('') + `<p style="font-size:.8rem">Prix relevés le ${j.prix_date}, susceptibles d’évoluer.</p>`
+        : `<p>Prix indicatif : <strong style="color:var(--forest)">${j.price_range}</strong></p>`;
+
+      const similaires = (j.similar_to || []).map(id => jeux.find(g => g.id === id)).filter(Boolean);
+      if (similaires.length) {
+        el('s-similaires').hidden = false;
+        el('similaires').innerHTML = similaires.map(s => `<a class="btn-secondary" href="jeu.html?id=${s.id}">${s.title}</a>`).join('');
+      }
+      if (j.faq?.length) {
+        el('s-faq').hidden = false;
+        el('faq').innerHTML = j.faq.map(f => `<details style="margin-bottom:.6rem"><summary style="cursor:pointer; font-weight:700">${f.q}</summary><p>${f.r}</p></details>`).join('');
+      }
     })();
   </script>
 </body>

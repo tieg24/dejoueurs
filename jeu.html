@@ -86,7 +86,7 @@
               <strong>${o.marchand}</strong>
               <span style="margin-left:auto; color:var(--forest); font-weight:700">${o.prix.toFixed(2).replace('.', ',')} €</span>
               <a class="btn-secondary" href="${o.url}" target="_blank" rel="noopener sponsored">Voir l’offre →</a>
-            </div>`).join('') + `<p style="font-size:.8rem">Prix relevés le ${j.prix_date}, susceptibles d’évoluer.</p>`
+            </div>`).join('') + `<p style="font-size:.8rem">${j.prix_date ? `Prix relevés le ${j.prix_date}, susceptibles d’évoluer.` : 'Prix indicatifs, à vérifier chez le marchand.'}</p>`
         : `<p>Prix indicatif : <strong style="color:var(--forest)">${j.price_range}</strong></p>`;
 
       const similaires = (j.similar_to || []).map(id => jeux.find(g => g.id === id)).filter(Boolean);

@@ -20,7 +20,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 14,
     "ambiance": "calme",
-    "regles": "10"
+    "regles": "10",
+    "description": "Vous êtes pilote et copilote d’un avion de ligne en approche. À chaque manche, vous lancez vos dés en secret puis les placez à tour de rôle sur le tableau de bord pour gérer vitesse, inclinaison, volets et train d’atterrissage.\nPendant le placement, silence : il faut deviner les intentions de son partenaire. Vous gagnez ensemble si l’avion se pose sans encombre."
   },
   {
     "id": "cascadia",
@@ -44,7 +45,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
-    "regles": "10"
+    "regles": "10",
+    "description": "À votre tour, choisissez un duo composé d’une tuile paysage et d’un jeton animal, puis ajoutez-les à votre territoire.\nIl faut former de grands habitats d’un seul tenant tout en plaçant saumons, ours, wapitis, buses et renards selon les objectifs de la partie. Les règles sont simples, les choix nombreux."
   },
   {
     "id": "harmonies",
@@ -67,7 +69,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
-    "regles": "10"
+    "regles": "10",
+    "description": "Prenez trois jetons colorés et empilez-les sur votre plateau pour créer montagnes, forêts, rivières, champs et villages.\nDes cartes animaux demandent des configurations précises : réussissez-les pour accueillir vos pensionnaires et marquer des points. Un casse-tête calme et très visuel."
   },
   {
     "id": "trio",
@@ -91,7 +94,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 6,
     "ambiance": "animee",
-    "regles": "2"
+    "regles": "2",
+    "description": "Le but est de réunir des trios de cartes identiques. À votre tour, révélez une carte au centre, ou la plus petite ou la plus grande de la main d’un joueur, la vôtre comprise.\nSi les valeurs diffèrent, tout se recache : à vous de retenir où elles étaient. Trois trios, ou le trio de 7, donnent la victoire."
   },
   {
     "id": "azul",
@@ -115,7 +119,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 8,
     "ambiance": "calme",
-    "regles": "10"
+    "regles": "10",
+    "description": "Vous décorez les murs d’un palais avec des carreaux de faïence. À chaque tour, prenez tous les carreaux d’une même couleur dans une fabrique ou au centre, puis remplissez vos lignes.\nLes carreaux en trop coûtent des points. Il faut bâtir son mur tout en surveillant les besoins des adversaires."
   },
   {
     "id": "codenames",
@@ -140,7 +145,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 14,
     "ambiance": "survoltee",
-    "regles": "2"
+    "regles": "2",
+    "description": "Deux équipes s’affrontent autour de 25 mots. Dans chacune, un maître-espion donne un indice d’un mot et un nombre pour faire trouver plusieurs cartes à ses coéquipiers.\nAttention aux mots adverses, et surtout à l’assassin, qui fait perdre immédiatement. La première équipe à retrouver tous ses agents gagne."
   },
   {
     "id": "7-wonders-duel",
@@ -162,7 +168,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
-    "regles": "long"
+    "regles": "long",
+    "description": "À deux, développez votre civilisation sur trois âges en choisissant des cartes dans une structure partagée. Chaque carte prise en libère d’autres pour votre adversaire.\nOn peut l’emporter par la force militaire, par la science, ou aux points à la fin de la partie."
   },
   {
     "id": "wingspan",
@@ -185,7 +192,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
-    "regles": "long"
+    "regles": "long",
+    "description": "Vous gérez une réserve naturelle et attirez des oiseaux dans trois milieux : forêt, prairie et zone humide.\nÀ votre tour, jouez un oiseau, cherchez de la nourriture, pondez des œufs ou piochez des cartes. Chaque oiseau installé renforce vos actions et crée des enchaînements."
   },
   {
     "id": "splendor",
@@ -208,7 +216,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
-    "regles": "10"
+    "regles": "10",
+    "description": "Vous êtes marchands de pierres précieuses à la Renaissance. Récoltez des jetons de gemmes pour acheter des cartes, qui réduisent ensuite le coût de vos achats.\nVotre prestige attire aussi des nobles. Le premier à 15 points déclenche la fin de la partie."
   },
   {
     "id": "love-letter",
@@ -234,7 +243,8 @@
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "animee",
-    "regles": "2"
+    "regles": "2",
+    "description": "Faites parvenir votre lettre à la princesse. Vous avez une carte en main : piochez-en une seconde, jouez l’une des deux et appliquez son effet.\nDéduisez les cartes des autres pour les éliminer, ou terminez la manche avec la carte la plus forte."
   },
   {
     "id": "skyjo",
@@ -261,7 +271,8 @@
       "trio"
     ],
     "vibe": "Retournez et échangez vos cartes pour finir avec le moins de points.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Chaque joueur dispose de douze cartes, en grande partie cachées. À votre tour, piochez et échangez pour remplacer les valeurs élevées.\nTrois cartes identiques dans une colonne sont éliminées. Lorsque quelqu’un a tout révélé, on compte : le plus petit total est le meilleur."
   },
   {
     "id": "dobble",
@@ -287,7 +298,8 @@
       "trio"
     ],
     "vibe": "Repérez avant les autres le symbole commun à deux cartes.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Chaque carte présente plusieurs symboles, et deux cartes en ont toujours exactement un en commun.\nSoyez le premier à le repérer et à le nommer. Plusieurs mini-jeux permettent de varier les parties, avec les petits comme avec les grands."
   },
   {
     "id": "uno",
@@ -313,7 +325,8 @@
       "dobble"
     ],
     "vibe": "Videz votre main à coups de couleurs, de chiffres et de coups bas.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Débarrassez-vous de vos cartes en suivant la couleur ou le symbole de la carte posée.\nPassez le tour, changez de sens ou faites piocher vos voisins. N’oubliez pas d’annoncer « Uno » quand il ne vous reste qu’une carte."
   },
   {
     "id": "6-qui-prend",
@@ -338,7 +351,8 @@
       "uno"
     ],
     "vibe": "Posez vos cartes sans ramasser la rangée et ses têtes de bœuf.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Tout le monde choisit une carte en même temps, puis les cartes rejoignent quatre rangées dans l’ordre croissant.\nCelui qui pose la sixième carte d’une rangée ramasse les cinq autres et leurs têtes de bœuf. Il faut en récolter le moins possible."
   },
   {
     "id": "loup-garou",
@@ -363,7 +377,8 @@
       "skyjo"
     ],
     "vibe": "Démasquez les loups avant qu’ils ne dévorent tout le village.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Le village abrite des loups-garous. La nuit, ils choisissent une victime ; le jour, les habitants débattent et votent pour éliminer un suspect.\nDes rôles comme la voyante ou la sorcière apportent des indices. Un meneur de jeu anime la partie."
   },
   {
     "id": "times-up",
@@ -386,7 +401,8 @@
       "uno"
     ],
     "vibe": "Faites deviner des célébrités en parlant, puis en un mot, puis en mimant.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "En équipes, faites deviner le même paquet de personnalités au fil de trois manches.\nD’abord en parlant librement, puis avec un seul mot, enfin en mimant. La mémoire des manches précédentes provoque de grands fous rires."
   },
   {
     "id": "aventuriers-du-rail",
@@ -410,7 +426,8 @@
       "cascadia"
     ],
     "vibe": "Reliez les villes avec vos wagons avant que la voie soit prise.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Collectionnez des cartes wagon pour prendre des liaisons entre les villes.\nVos cartes destination indiquent les trajets secrets à réaliser : réussis, ils rapportent des points ; manqués, ils en retirent. Gare aux adversaires qui bloquent la voie."
   },
   {
     "id": "catan",
@@ -433,7 +450,8 @@
       "aventuriers-du-rail"
     ],
     "vibe": "Échangez des ressources et développez vos colonies sur l’île.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Installez-vous sur une île et produisez bois, argile, laine, blé et minerai grâce aux lancers de dés.\nÉchangez avec les autres pour construire routes, colonies et villes. Le premier à 10 points gagne."
   },
   {
     "id": "carcassonne",
@@ -458,7 +476,8 @@
       "cascadia"
     ],
     "vibe": "Posez des tuiles pour bâtir cités, routes et prairies.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Piochez une tuile et posez-la pour agrandir un paysage commun de villes, routes, abbayes et champs.\nPlacez vos partisans au bon moment pour marquer des points. Les règles s’apprennent vite et les coups rusés ne manquent pas."
   },
   {
     "id": "dixit",
@@ -482,7 +501,8 @@
       "codenames"
     ],
     "vibe": "Devinez la carte illustrée cachée derrière un indice poétique.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Le conteur choisit une carte illustrée et donne un indice. Les autres ajoutent une carte qui pourrait correspondre, puis chacun vote.\nL’indice ne doit être ni trop évident ni trop obscur. Un jeu d’imagination accessible à tous."
   },
   {
     "id": "just-one",
@@ -507,7 +527,8 @@
       "skyjo"
     ],
     "vibe": "Trouvez le mot mystère grâce à des indices uniques.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Un joueur doit trouver un mot mystère. Les autres écrivent chacun un indice d’un seul mot.\nLes indices identiques sont effacés avant d’être montrés : il faut être utile et original. Tout le monde gagne ou perd ensemble."
   },
   {
     "id": "the-mind",
@@ -532,7 +553,8 @@
       "love-letter"
     ],
     "vibe": "Posez vos cartes dans l’ordre, ensemble et sans parler.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Vous devez poser ensemble des cartes numérotées de 1 à 100 dans l’ordre croissant, sans parler ni faire de signes.\nTout repose sur le rythme et l’écoute. Les niveaux deviennent de plus en plus difficiles."
   },
   {
     "id": "skull-king",
@@ -556,7 +578,8 @@
       "skyjo"
     ],
     "vibe": "Bluffez sur les fleurs et les crânes cachés.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Chacun pose face cachée des fleurs ou un crâne. Un joueur annonce ensuite combien de fleurs il pense pouvoir révéler, et les autres surenchérissent.\nLe plus audacieux retourne les cartes : au premier crâne, c’est perdu. Deux défis réussis donnent la victoire."
   },
   {
     "id": "mysterium",
@@ -580,7 +603,8 @@
       "pandemic"
     ],
     "vibe": "Un fantôme guide les médiums avec des visions illustrées.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "L’un de vous incarne un fantôme qui ne peut pas parler. Il distribue des cartes illustrées pour aider les médiums à élucider sa mort.\nChacun doit interpréter ses visions afin de trouver suspect, lieu et arme. Toute l’équipe réussit ou échoue ensemble."
   },
   {
     "id": "cluedo",
@@ -604,7 +628,8 @@
       "splendor"
     ],
     "vibe": "Trouvez le coupable, l’arme et le lieu du crime.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Un crime a été commis dans le manoir. Parcourez les pièces et formulez des hypothèses sur le coupable, l’arme et le lieu.\nLes cartes que vos adversaires vous montrent permettent d’éliminer des pistes. Le premier à accuser juste gagne."
   },
   {
     "id": "patchwork",
@@ -627,7 +652,8 @@
       "harmonies"
     ],
     "vibe": "Assemblez à deux la plus belle couverture.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "À deux, achetez des pièces de tissu avec des boutons et placez-les sur votre plateau pour former une couverture.\nChaque pièce coûte aussi du temps. Remplissez les espaces au mieux, car les trous font perdre des points."
   },
   {
     "id": "pandemic",
@@ -651,7 +677,8 @@
       "aventuriers-du-rail"
     ],
     "vibe": "Unissez vos forces pour stopper les épidémies mondiales.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Quatre maladies se propagent dans le monde. Chacun a un rôle et ses talents pour voyager, soigner et rechercher des remèdes.\nDécidez ensemble des priorités : il faut découvrir les quatre remèdes avant d’être débordés."
   },
   {
     "id": "kingdomino",
@@ -675,7 +702,8 @@
       "trio"
     ],
     "vibe": "Agrandissez votre royaume avec des dominos de paysages.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Choisissez des dominos composés de paysages et construisez un royaume de 5 cases sur 5.\nPlus un domaine est grand et orné de couronnes, plus il rapporte. Prendre le meilleur domino vous fait choisir plus tard au tour suivant."
   },
   {
     "id": "qwirkle",
@@ -699,7 +727,8 @@
       "splendor"
     ],
     "vibe": "Alignez formes et couleurs pour marquer un maximum de points.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Posez des pièces en alignant soit la même couleur, soit la même forme, sans doublon.\nChaque ligne agrandie rapporte des points, et une ligne complète de six déclenche un bonus. Simple à comprendre, stratégique à jouer."
   },
   {
     "id": "jungle-speed",
@@ -724,6 +753,7 @@
       "trio"
     ],
     "vibe": "Attrapez le totem avant votre adversaire.",
-    "affiliate_url": "https://www.philibertnet.com/"
+    "affiliate_url": "https://www.philibertnet.com/",
+    "description": "Retournez vos cartes à tour de rôle. Quand deux symboles identiques apparaissent, les joueurs concernés se ruent sur le totem.\nLes formes se ressemblent et les cartes spéciales sèment la pagaille. Le premier sans carte gagne."
   }
 ]

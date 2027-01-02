@@ -1,8 +1,7 @@
 [
   {
-    "id": "sky-team",
+    "id": "skyteam",
     "title": "Sky Team",
-    "image":"skyteam.jpg",
     "emoji": "✈️",
     "players": "2",
     "duration": "15 min",
@@ -50,8 +49,6 @@
   {
     "id": "harmonies",
     "title": "Harmonies",
-    "image":"harmonie.jpg",
-    "video": "video/video catan.mp4",
     "emoji": "🦊",
     "players": "1-4",
     "duration": "30 min",
@@ -344,9 +341,8 @@
     "affiliate_url": "https://www.philibertnet.com/"
   },
   {
-    "id": "loups-garous",
+    "id": "loup-garou",
     "title": "Les Loups-Garous de Thiercelieux",
-    "image":"loup-garou.jpg",
     "emoji": "🐺",
     "age": 10,
     "ambiance": "survoltee",
@@ -442,7 +438,6 @@
   {
     "id": "carcassonne",
     "title": "Carcassonne",
-    "image":"carcassone.jpg",
     "emoji": "🏰",
     "age": 7,
     "ambiance": "calme",
@@ -540,9 +535,8 @@
     "affiliate_url": "https://www.philibertnet.com/"
   },
   {
-    "id": "skull",
+    "id": "skull-king",
     "title": "Skull",
-    "image":"skull-king.jpg",
     "emoji": "💀",
     "age": 10,
     "ambiance": "animee",

@@ -12,16 +12,32 @@
       "coop"
     ],
     "similar_to": [
-      "cascadia",
-      "harmonies",
-      "love-letter"
+      "the-mind",
+      "patchwork",
+      "7-wonders-duel"
     ],
     "vibe": "Coopération tendue et silencieuse pour faire atterrir un avion ensemble.",
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 14,
     "ambiance": "calme",
     "regles": "10",
-    "description": "Vous êtes pilote et copilote d’un avion de ligne en approche. À chaque manche, vous lancez vos dés en secret puis les placez à tour de rôle sur le tableau de bord pour gérer vitesse, inclinaison, volets et train d’atterrissage.\nPendant le placement, silence : il faut deviner les intentions de son partenaire. Vous gagnez ensemble si l’avion se pose sans encombre."
+    "description": "Vous êtes pilote et copilote d’un avion de ligne en approche. À chaque manche, vous lancez vos dés en secret puis les placez à tour de rôle sur le tableau de bord pour gérer vitesse, inclinaison, volets et train d’atterrissage.\nPendant le placement, silence : il faut deviner les intentions de son partenaire. Vous gagnez ensemble si l’avion se pose sans encombre.",
+    "comment_jouer": "1. Installez le tableau de bord et choisissez l’aéroport.\n2. À chaque manche, chacun lance ses dés derrière son écran.\n3. Posez vos dés à tour de rôle, sans parler, sur les commandes.\n4. Gérez vitesse, axe, volets, train et trafic jusqu’à l’atterrissage.",
+    "faq": [
+      {
+        "q": "Peut-on jouer à Sky Team seul ou à plus de deux ?",
+        "r": "Non, le jeu est conçu pour exactement deux joueurs."
+      },
+      {
+        "q": "Peut-on parler pendant la partie ?",
+        "r": "On discute avant de lancer les dés, puis on se tait pendant leur placement."
+      },
+      {
+        "q": "Est-ce un jeu coopératif ?",
+        "r": "Oui, le pilote et le copilote gagnent ou perdent ensemble."
+      }
+    ],
+    "avis": ""
   },
   {
     "id": "cascadia",
@@ -39,14 +55,30 @@
     "similar_to": [
       "harmonies",
       "azul",
-      "wingspan"
+      "carcassonne"
     ],
     "vibe": "Créez un écosystème apaisant du Nord-Ouest américain à base de tuiles.",
     "affiliate_url": "https://www.philibertnet.com/",
     "age": 10,
     "ambiance": "calme",
     "regles": "10",
-    "description": "À votre tour, choisissez un duo composé d’une tuile paysage et d’un jeton animal, puis ajoutez-les à votre territoire.\nIl faut former de grands habitats d’un seul tenant tout en plaçant saumons, ours, wapitis, buses et renards selon les objectifs de la partie. Les règles sont simples, les choix nombreux."
+    "description": "À votre tour, choisissez un duo composé d’une tuile paysage et d’un jeton animal, puis ajoutez-les à votre territoire.\nIl faut former de grands habitats d’un seul tenant tout en plaçant saumons, ours, wapitis, buses et renards selon les objectifs de la partie. Les règles sont simples, les choix nombreux.",
+    "comment_jouer": "1. Choisissez un duo : une tuile paysage et un jeton animal.\n2. Ajoutez la tuile à votre territoire.\n3. Placez l’animal sur une tuile qui l’accepte.\n4. En fin de partie, marquez les points des animaux et des habitats.",
+    "faq": [
+      {
+        "q": "Peut-on jouer à Cascadia en solo ?",
+        "r": "Oui, le jeu se joue de 1 à 4 joueurs."
+      },
+      {
+        "q": "Les règles sont-elles difficiles ?",
+        "r": "Non, un tour consiste à choisir et placer une tuile et un animal."
+      },
+      {
+        "q": "Les joueurs s’affrontent-ils directement ?",
+        "r": "Très peu : chacun construit son propre territoire et la rivalité porte sur le choix des duos."
+      }
+    ],
+    "avis": ""
   },
   {
     "id": "harmonies",
@@ -70,7 +102,23 @@
     "age": 10,
     "ambiance": "calme",
     "regles": "10",
-    "description": "Prenez trois jetons colorés et empilez-les sur votre plateau pour créer montagnes, forêts, rivières, champs et villages.\nDes cartes animaux demandent des configurations précises : réussissez-les pour accueillir vos pensionnaires et marquer des points. Un casse-tête calme et très visuel."
+    "description": "Prenez trois jetons colorés et empilez-les sur votre plateau pour créer montagnes, forêts, rivières, champs et villages.\nDes cartes animaux demandent des configurations précises : réussissez-les pour accueillir vos pensionnaires et marquer des points. Un casse-tête calme et très visuel.",
+    "comment_jouer": "1. Prenez un groupe de trois jetons colorés.\n2. Placez-les sur votre plateau pour former des paysages.\n3. Prenez éventuellement une carte animal.\n4. Reproduisez son motif pour y installer des animaux et marquer des points.",
+    "faq": [
+      {
+        "q": "Peut-on jouer à Harmonies en solo ?",
+        "r": "Oui, le jeu se joue de 1 à 4 joueurs."
+      },
+      {
+        "q": "Harmonies ressemble-t-il à Cascadia ?",
+        "r": "Les deux font construire un paysage, mais Harmonies ajoute l’empilement en relief."
+      },
+      {
+        "q": "Le jeu convient-il aux débutants ?",
+        "r": "Oui, les règles sont courtes, même si bien optimiser demande de la réflexion."
+      }
+    ],
+    "avis": ""
   },
   {
     "id": "trio",

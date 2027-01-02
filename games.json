@@ -37,7 +37,15 @@
         "r": "Oui, le pilote et le copilote gagnent ou perdent ensemble."
       }
     ],
-    "avis": ""
+    "avis": "",
+    "offres": [
+      {
+        "marchand": "Philibert",
+        "prix": 26.9,
+        "url": "https://www.philibertnet.com/fr/le-scorpion-masque/122587-sky-team-807658001270.html"
+      }
+    ],
+    "prix_date": "02/01/2027"
   },
   {
     "id": "cascadia",
@@ -78,7 +86,24 @@
         "r": "Très peu : chacun construit son propre territoire et la rivalité porte sur le choix des duos."
       }
     ],
-    "avis": ""
+    "avis": "",
+    "offres": [
+      {
+        "marchand": "Philibert",
+        "prix": 35.95,
+        "url": "https://www.philibertnet.com/fr/lucky-duck-games/101531-cascadia-787790591092.html"
+      },
+      {
+        "marchand": "Archi-Chouette",
+        "prix": 39.9,
+        "url": "https://archi-chouette.fr/jeux/jeux-de-societe/type-de-jeux-/jeux-de-plateau-/7702-cascadia-787790591092.html"
+      },
+      {
+        "marchand": "Luditoyz",
+        "prix": 39.9,
+        "url": "https://luditoyz-jeux-jouets.com/strategie/8036-cascadia-787790591092.html"
+      }
+    ]
   },
   {
     "id": "harmonies",
@@ -118,7 +143,14 @@
         "r": "Oui, les règles sont courtes, même si bien optimiser demande de la réflexion."
       }
     ],
-    "avis": ""
+    "avis": "",
+    "offres": [
+      {
+        "marchand": "Philibert",
+        "prix": 32.5,
+        "url": "https://www.philibertnet.com/fr/libellud/134456-harmonies-3558380116684.html"
+      }
+    ]
   },
   {
     "id": "trio",
@@ -209,7 +241,7 @@
       "strategie"
     ],
     "similar_to": [
-      "sky-team",
+      "skyteam",
       "splendor"
     ],
     "vibe": "Un affrontement stratégique tendu à deux pour bâtir la plus grande civilisation.",
@@ -596,7 +628,7 @@
       "amoureux"
     ],
     "similar_to": [
-      "sky-team",
+      "skyteam",
       "trio",
       "love-letter"
     ],
@@ -695,7 +727,7 @@
       "cocooning"
     ],
     "similar_to": [
-      "sky-team",
+      "skyteam",
       "cascadia",
       "harmonies"
     ],

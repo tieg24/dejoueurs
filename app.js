@@ -126,7 +126,6 @@ function renderGames() {
   </div>
   <div class="game-meta">
     <span>👥 ${game.players}</span>
-    <span>🎂 ${game.age}+</span>
     <span>⏱ ${game.duration}</span>
   </div>
   <div class="game-title">${game.title}</div>

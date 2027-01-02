@@ -103,7 +103,17 @@
         "prix": 39.9,
         "url": "https://luditoyz-jeux-jouets.com/strategie/8036-cascadia-787790591092.html"
       }
-    ]
+    ],
+    "note": 4.5,
+    "fiche_technique": {
+      "Auteur": "Randy Flynn",
+      "Illustrations": "Beth Sobel",
+      "Éditeurs": "Flatout Games, AEG, Lucky Duck Games (VF)",
+      "Année": "2021",
+      "Mécanique": "Placement de tuiles et de jetons",
+      "Récompense": "Spiel des Jahres 2022"
+    },
+    "avis_joueurs": []
   },
   {
     "id": "harmonies",

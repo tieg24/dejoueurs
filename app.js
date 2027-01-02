@@ -137,7 +137,7 @@ function renderGames() {
     .join('');
 
   document.querySelectorAll('.game-card').forEach(card => {
-    card.addEventListener('click', () => openProduct(card.dataset.id));
+    card.addEventListener('click', () => location.href = `jeu.html?id=${card.dataset.id}`;
   });
 }
 

@@ -32,7 +32,7 @@ const formules = {
     'En journée ou en soirée, sur réservation.', 'Renforcer la coopération et la communication.',
     'Un défi Just One, une manche de Codenames et une finale sur Pandemic en équipes.'],
   'Afterwork': [
-    'Les équipes qui veulent prolonger la journée, sur devis selon l’effectif.', 'Des jeux d’ambiance avec un animateur.',
+    'Les équipes qui veulent prolonger la journée, à partir de 100 € HT.', 'Des jeux d’ambiance avec un animateur.',
     'Dans vos locaux ou un lieu à convenir.', 'Après le travail, sur réservation.',
     'Créer du lien dans un cadre détendu.',
     'Time’s Up !, Codenames et Les Loups-Garous selon la taille du groupe.'],
